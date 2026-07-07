@@ -12,113 +12,119 @@
     <link rel="stylesheet" href="css/index.css" />
     <style>
       body { user-select: text; }
-      .questions-page { max-width: 1240px; margin: 0 auto; padding: 42px 18px 72px; }
-      .questions-layout { display: grid; grid-template-columns: minmax(0, 1fr) 280px; gap: 24px; align-items: start; }
-      .questions-hero, .questions-card, .questions-toc { background-color: rgba(255, 255, 255, 0.86); border: 1px solid rgba(81, 173, 210, 0.18); border-radius: 16px; box-shadow: 0 10px 28px rgba(0, 0, 0, 0.08); }
-      .questions-hero { margin-bottom: 22px; padding: 28px; }
-      .questions-hero h1 { margin: 0 0 12px; font-size: 34px; line-height: 1.35; font-weight: 700; color: #1e1e1e; }
-      .questions-hero p { margin: 0; line-height: 1.9; color: #555; }
+      #wallpaper { background: #f8fafc; }
+      .questions-page { width: 100%; max-width: 1180px; margin: 0 auto; padding: 44px 24px 76px; }
+      .questions-layout { display: grid; grid-template-columns: minmax(0, 1fr) 260px; gap: 44px; align-items: start; }
+      .questions-hero { margin-bottom: 30px; padding-bottom: 24px; border-bottom: 1px solid #e5e7eb; }
+      .questions-hero h1 { margin: 0 0 12px; font-size: 34px; line-height: 1.35; font-weight: 800; color: #111827; }
+      .questions-hero p { margin: 0; line-height: 1.9; color: #4b5563; }
       .questions-tags { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
-      .questions-tags span { padding: 7px 12px; border-radius: 999px; background-color: #c3ddde; color: #333; font-weight: 600; }
-      .questions-card { padding: 30px; }
-      .questions-content h2 { margin: 42px 0 18px; padding-left: 12px; border-left: 5px solid #51add2; font-size: 26px; line-height: 1.45; font-weight: 700; }
+      .questions-tags span { padding: 5px 10px; border-radius: 999px; background-color: #eef2f7; color: #475569; font-size: 13px; font-weight: 600; }
+      .questions-card { padding: 0; background: transparent; border: 0; box-shadow: none; }
+      .questions-content h2 { margin: 46px 0 18px; padding-bottom: 10px; border-bottom: 1px solid #e5e7eb; font-size: 27px; line-height: 1.45; font-weight: 800; color: #111827; }
       .questions-content h2:first-child { margin-top: 0; }
-      .questions-content h3 { margin: 30px 0 14px; padding: 14px 16px; border-radius: 12px; background-color: rgba(195, 221, 222, 0.55); font-size: 20px; line-height: 1.5; font-weight: 700; }
-      .questions-content h4 { margin: 22px 0 10px; font-size: 17px; font-weight: 700; color: #333; }
-      .questions-content p { margin: 10px 0; line-height: 1.95; font-size: 15px; color: #333; word-break: break-word; }
+      .questions-content h3 { margin: 32px 0 12px; padding: 0; border: 0; background: transparent; color: #1f2937; font-size: 21px; line-height: 1.5; font-weight: 700; }
+      .questions-content h4 { margin: 24px 0 10px; font-size: 17px; font-weight: 700; color: #374151; }
+      .questions-content p { margin: 10px 0; line-height: 1.95; font-size: 15px; color: #374151; word-break: break-word; }
       .questions-content a { color: #51add2; font-weight: 600; }
-      .questions-content figure { margin: 18px 0 28px; padding: 12px; border: 1px solid rgba(81, 173, 210, 0.16); border-radius: 14px; background-color: rgba(255, 255, 255, 0.7); }
-      .questions-content img { display: block; max-width: 100%; height: auto; margin: 0 auto; border-radius: 10px; border: 1px solid rgba(0, 0, 0, 0.08); }
+      .questions-content ul { padding-left: 24px; margin: 8px 0 12px; }
+      .questions-content li { list-style: disc; margin-bottom: 8px; line-height: 1.85; font-size: 15px; }
+      .questions-content figure { margin: 18px 0 30px; padding: 0; border: 0; background: transparent; }
+      .questions-content img { display: block; max-width: 100%; height: auto; margin: 0 auto; border-radius: 6px; border: 1px solid rgba(0, 0, 0, 0.08); }
       .questions-content figcaption { margin-top: 8px; text-align: center; font-size: 12px; color: #777; }
-      .questions-content pre { margin: 16px 0; padding: 16px; overflow-x: auto; border-radius: 12px; background-color: #f5f7f8; border: 1px solid #dde8ea; color: #333; user-select: text; }
-      .questions-toc { position: sticky; top: 96px; padding: 18px; max-height: calc(100vh - 120px); overflow: auto; }
-      .questions-toc-title { margin: 0 0 12px; font-size: 18px; font-weight: 700; color: #1e1e1e; }
-      .questions-toc a { display: block; padding: 8px 10px; border-radius: 8px; color: #333; line-height: 1.45; }
-      .questions-toc a:hover { background-color: rgba(195, 221, 222, 0.55); color: #51add2; }
-      .questions-toc .toc-h3 { padding-left: 22px; font-size: 13px; color: #666; }
+      .questions-content pre { margin: 16px 0; padding: 16px; overflow-x: auto; border-radius: 6px; background-color: #f8fafc; border: 1px solid #dfe3e8; color: #333; user-select: text; }
+      .questions-toc { position: sticky; top: 96px; padding: 2px 0 2px 18px; max-height: calc(100vh - 120px); overflow: auto; border-left: 1px solid #e5e7eb; background: transparent; }
+      .questions-toc-title { margin: 0 0 10px; font-size: 15px; font-weight: 800; color: #111827; }
+      .questions-toc a { display: block; padding: 5px 0; color: #64748b; line-height: 1.45; }
+      .questions-toc a:hover { color: #0f766e; }
+      .questions-toc .toc-h3 { padding-left: 14px; font-size: 13px; color: #94a3b8; }
       @media screen and (max-width: 991px) {
         nav li a { float: none; display: block; margin: 0; padding: 8px 0; font-size: 16px; line-height: 24px; }
         .navbar-nav { padding: 8px 0 12px; }
-        .questions-page { width: 100%; padding: 24px 12px 48px; overflow-x: hidden; }
-        .questions-layout { display: flex; flex-direction: column; gap: 14px; }
-        .questions-toc { position: static; order: -1; width: 100%; max-height: 220px; padding: 14px; overflow-y: auto; }
+        .questions-page { width: 100%; padding: 24px 16px 48px; overflow-x: hidden; }
+        .questions-layout { display: flex; flex-direction: column; gap: 20px; }
+        .questions-toc { position: static; order: -1; width: 100%; max-height: 220px; padding: 0 0 14px; overflow-y: auto; border-left: 0; border-bottom: 1px solid #e5e7eb; }
         .questions-toc-title { font-size: 16px; }
-        .questions-toc a { padding: 7px 8px; font-size: 13px; }
-        .questions-toc .toc-h3 { padding-left: 16px; font-size: 12px; }
-        .questions-hero { padding: 20px; margin-bottom: 14px; border-radius: 14px; }
+        .questions-toc a { padding: 5px 0; font-size: 13px; }
+        .questions-toc .toc-h3 { padding-left: 14px; font-size: 12px; }
+        .questions-hero { padding-bottom: 18px; margin-bottom: 18px; }
         .questions-hero h1 { font-size: 24px; line-height: 1.4; }
         .questions-hero p { font-size: 14px; line-height: 1.8; }
         .questions-tags { gap: 8px; }
         .questions-tags span { padding: 6px 10px; font-size: 12px; }
-        .questions-card { width: 100%; padding: 18px; border-radius: 14px; }
+        .questions-card { width: 100%; padding: 0; }
         .questions-content h2 { margin: 30px 0 14px; font-size: 22px; }
-        .questions-content h3 { margin: 22px 0 12px; padding: 12px; font-size: 17px; }
+        .questions-content h3 { margin: 24px 0 10px; padding: 0; font-size: 17px; }
         .questions-content h4 { font-size: 16px; }
         .questions-content p, .questions-content a, .questions-content b { font-size: 14px; line-height: 1.85; overflow-wrap: anywhere; word-break: break-word; }
-        .questions-content figure { margin: 14px 0 22px; padding: 8px; border-radius: 12px; }
+        .questions-content li { font-size: 14px; line-height: 1.85; }
+        .questions-content figure { margin: 14px 0 22px; padding: 0; }
         .questions-content img { width: 100%; max-width: 100%; }
         .questions-content pre { padding: 12px; font-size: 12px; white-space: pre-wrap; word-break: break-word; }
       }
       @media screen and (max-width: 480px) {
-        .questions-page { padding: 18px 8px 40px; }
-        .questions-hero, .questions-card, .questions-toc { box-shadow: 0 6px 18px rgba(0, 0, 0, 0.07); }
-        .questions-hero { padding: 16px; }
+        .questions-page { padding: 18px 12px 40px; }
         .questions-hero h1 { font-size: 21px; }
-        .questions-card { padding: 14px; }
+        .questions-card { padding: 0; }
         .questions-content h2 { font-size: 20px; }
         .questions-content h3 { font-size: 16px; }
       }
+       .logo{
+                  font-weight: 700!important;
+                }
+                .navber-item{
+                  font-weight: 800!important;
+                }
     </style>
   </head>
   <body>
     <div id="wallpaper"></div>
-    <div class="top">
+            <div class="top">
       <div class="container">
-          <nav class="navbar navbar-expand-lg navbar-light">
-            <a class="navbar-brand" href="/"
-              ><div class="logo">Katofrp</div></a
-            >
-            <button
-              class="navbar-toggler"
-              type="button"
-              data-toggle="collapse"
-              data-target="#navbarNavDropdown"
-              aria-controls="navbarNavDropdown"
-              aria-expanded="false"
-              aria-label="Toggle navigation"
-            >
-              <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse" id="navbarNavDropdown">
-              <ul class="navbar-nav ml-auto">
-                <li class="navber-item active" data-path="/frp/">
-                  <a href="/">首页</a>
-                </li>
-                <li class="navber-item" data-path="/frp/articles/">
-                  <a target="_blank" href="articles.html">文章教程</a>
-                </li>
-                <li class="navber-item" data-path="/frp/manual/">
-                  <a target="_blank" href="/question.html">常见问题解答</a>
-                </li>
-                 <li class="navber-item" data-path="/frp/articles/">
-                  <a target="_blank" href="video.html">视频教程</a>
-                </li>
-                <li class="navber-item" data-path="/frp/manual/">
-                  <a target="_blank" href="https://cloud.tanggaoyun.cn/aff/YNYAOMNZ">MC面板云服</a>
-                </li>
-                
-                <li class="navber-item" data-path="/frp/history/">
-                  <a target="_blank" href="https://qm.qq.com/q/AGIm3K3ziK">官群</a>
-                </li>
-                 <li class="navber-item" data-path="/frp/history/">
-                  <a target="_blank" href="https://pd.qq.com/s/gs2gdbhia">QQ频道</a>
-                </li>
-                <!-- <li class="navber-item">
-                  <a href="https://www.coze.cn/store/agent/7540617672967422004?bot_id=true&bid=6ha49se8g700r" target="_blank">AI联机问题解决（测试）</a>
-                </li> -->
-              </ul>
-            </div>
-          </nav>
+        <nav class="navbar navbar-expand-lg navbar-light">
+          <a class="navbar-brand" href="/"
+            ><div class="logo">Katofrp</div></a
+          >
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-toggle="collapse"
+            data-target="#navbarNavDropdown"
+            aria-controls="navbarNavDropdown"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarNavDropdown">
+            <ul class="navbar-nav ml-auto">
+              <li class="navber-item active" data-path="/frp/">
+                <a href="/">首页</a>
+              </li>
+              <li class="navber-item" data-path="/frp/articles/">
+                <a target="_blank" href="articles.html">文章教程</a>
+              </li>
+              <li class="navber-item" data-path="/frp/manual/">
+                <a target="_blank" href="/question.html">常见问题解答</a>
+              </li>
+              <li class="navber-item" data-path="/frp/articles/">
+                <a target="_blank" href="video.html">视频教程</a>
+              </li>
+              <li class="navber-item" data-path="/frp/manual/">
+                <a target="_blank" href="https://cloud.tanggaoyun.cn/aff/YNYAOMNZ">MC面板云服</a>
+              </li>
+              <li class="navber-item" data-path="/frp/history/">
+                <a target="_blank" href="https://qm.qq.com/q/AGIm3K3ziK">官群</a>
+              </li>
+              <li class="navber-item" data-path="/frp/history/">
+                <a target="_blank" href="https://pd.qq.com/s/gs2gdbhia">QQ频道</a>
+              </li>
+              <!-- <li class="navber-item">
+                <a href="https://www.coze.cn/store/agent/7540617672967422004?bot_id=true&bid=6ha49se8g700r" target="_blank">AI联机问题解决（测试）</a>
+              </li> -->
+            </ul>
+          </div>
+        </nav>
       </div>
     </div>
     <div class="middle">
@@ -302,23 +308,29 @@
         </div>
       </main>
     </div>
-      <footer>
+              <footer>
       <div class="copyright" style="text-align: center;">
       <!--  <img src="https://counter.katomegumi.net/get/@katofrp" style="text-align: center;margin-top: 15px;" alt="katolan" id="footer-logo"/> -->
         <p>
-          记住我们的官方网站：<a href="https://www.frp.moe" target="_blank">frp.moe</a> <br/>
+          <!-- 记住我们的官方网站：<a href="https://www.frp.moe" target="_blank">frp.moe</a> <br/> -->
             任何使用问题可以加入<a href="https://qm.qq.com/q/jhzFDyBPz4" target="_blank">官方QQ群</a>：599075373 <br />
-          Copyright&nbsp;©&nbsp;2024&nbsp;<a
-            href="https://www.katomegumi.net/"
+         Copyright&nbsp;©&nbsp;2024&nbsp;<a
+            href="https://www.skykite.net/"
             target="_blank"
-            >Katomegumi</a
+            >Skykite Team.</a
           >,&nbsp;All&nbsp;rights&nbsp;reserved.<br />
             <a href="https://afdian.com/a/seeyouagain" target="_blank">赞助支持我们</a> |
             <a href="changelog.html" target="_blank">版本更新日志</a> |
           <a href="https://s.threatbook.com/report/file/07afe4373e3fda3ee1dd103e693a9e48eb18f257d96c738b3371d3a39ebb2d2f" target="_blank">微步软件安全报告</a> |
-            <a href="https://www.coze.cn/store/agent/7540617672967422004?bot_id=true&bid=6ha49se8g700r" target="_blank">让AI来解决联机问题（测试）</a>
-          | <a href="https://pd.qq.com/s/gs2gdbhia" target="_blank"> 联机QQ频道</a>
+            <a href="./terms.html" target="_blank">隐私协议与使用协议</a>
+          | <a href="https://pd.qq.com/s/gs2gdbhia" target="_blank"> 联机QQ频道</a> | 合作QQ：2968608803
             <!-- <a href="https://www.frp.moe/privacy.html" target="_blank">隐私政策</a> -->
+             <br/>
+
+              <a href="https://www.skykite.net/" target="_blank">重庆云鸢科技有限公司</a> |
+              <a href="https://beian.miit.gov.cn/" target="_blank">渝ICP备2026001056号-3</a> |
+             <a href="https://beian.mps.gov.cn/#/query/webSearch?code=50009802003066" target="_blank">渝公网安备50009802003066号</a> |
+             <a href="https://beian.miit.gov.cn/" target="_blank">增值业务许可证(ISP/IDC/CDN/VPN) B1-20250762</a>
         </p>
       </div>
     </footer>
