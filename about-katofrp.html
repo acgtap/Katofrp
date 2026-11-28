@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Katofrp 是什么？我的世界 Java 版异地联机指南 | Katofrp 帮助文档</title>
+    <meta name="description" content="Katofrp 是一款 Windows 游戏联机工具。以《我的世界》Java 版为例，跟着实机截图开放局域网世界、启动端口转发、复制连接地址，让异地好友直接加入。附连接超时、无效会话和模组不匹配的排查方法。" />
+    <meta name="keywords" content="Katofrp 是什么, Katofrp 产品介绍, Katofrp 联机工具, Katofrp 下载, Minecraft Java 版异地联机, 我的世界局域网开房, 我的世界好友联机, Minecraft 游戏端口转发, 我的世界直接连接, 我的世界连接超时, Minecraft 无效会话" />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <link rel="canonical" href="https://katofrp.yunyuan.cloud/about-katofrp.html" />
+
+    <meta property="og:locale" content="zh_CN" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Katofrp 帮助文档" />
+    <meta property="og:title" content="Katofrp 是什么？我的世界 Java 版异地联机指南 | Katofrp 帮助文档" />
+    <meta property="og:description" content="Katofrp 是一款 Windows 游戏联机工具。以《我的世界》Java 版为例，跟着实机截图开放局域网世界、启动端口转发、复制连接地址，让异地好友直接加入。附连接超时、无效会话和模组不匹配的排查方法。" />
+    <meta property="og:url" content="https://katofrp.yunyuan.cloud/about-katofrp.html" />
+    <meta property="og:image" content="https://katofrp.yunyuan.cloud/media/docs-share.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Katofrp 帮助文档和粉色 Logo" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Katofrp 是什么？我的世界 Java 版异地联机指南 | Katofrp 帮助文档" />
+    <meta name="twitter:description" content="Katofrp 是一款 Windows 游戏联机工具。以《我的世界》Java 版为例，跟着实机截图开放局域网世界、启动端口转发、复制连接地址，让异地好友直接加入。附连接超时、无效会话和模组不匹配的排查方法。" />
+    <meta name="twitter:image" content="https://katofrp.yunyuan.cloud/media/docs-share.jpg" />
+    <meta name="twitter:image:alt" content="Katofrp 帮助文档和粉色 Logo" />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "@id": "https://katofrp.yunyuan.cloud/about-katofrp.html",
+        "url": "https://katofrp.yunyuan.cloud/about-katofrp.html",
+        "name": "Katofrp 是什么？我的世界 Java 版异地联机指南 | Katofrp 帮助文档",
+        "description": "Katofrp 是一款 Windows 游戏联机工具。以《我的世界》Java 版为例，跟着实机截图开放局域网世界、启动端口转发、复制连接地址，让异地好友直接加入。附连接超时、无效会话和模组不匹配的排查方法。",
+        "inLanguage": "zh-CN",
+        "breadcrumb": {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "首页",
+              "item": "https://katofrp.yunyuan.cloud/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "帮助文档",
+              "item": "https://katofrp.yunyuan.cloud/question.html"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "游戏联机教程文章",
+              "item": "https://katofrp.yunyuan.cloud/articles.html"
+            },
+            {
+              "@type": "ListItem",
+              "position": 4,
+              "name": "Katofrp 是什么？我的世界异地联机指南",
+              "item": "https://katofrp.yunyuan.cloud/about-katofrp.html"
+            }
+          ]
+        },
+        "mainEntity": {
+          "@type": "TechArticle",
+          "headline": "Katofrp 是什么？我的世界异地联机指南",
+          "image": "https://katofrp.yunyuan.cloud/media/guides/minecraft/direct-connect.webp",
+          "inLanguage": "zh-CN",
+          "mainEntityOfPage": {
+            "@id": "https://katofrp.yunyuan.cloud/about-katofrp.html"
+          }
+        }
+      }
+    </script>
+    <link rel="icon" href="media/lo.png" />
+    <link rel="stylesheet" href="css/docs.css" />
+    <script src="js/docs.js" defer></script>
+    <script src="js/site-footer.js" defer></script>
+  </head>
+  <body>
+    <a class="docs-skip" href="#main-content">跳到正文</a>
+    <header class="docs-header">
+      <div class="docs-header-row">
+        <a class="docs-brand" href="question.html">
+          <img src="media/site-logo.webp" alt="" width="30" height="30" />
+          Katofrp 帮助文档
+        </a>
+        <a class="docs-download" href="index.html#download">下载客户端</a>
+      </div>
+      <div class="docs-toolbar">
+        <button type="button" aria-controls="docs-sidebar" aria-expanded="false" hidden>
+          <span class="docs-menu-icon" aria-hidden="true"></span>菜单
+        </button>
+        <button type="button" aria-controls="docs-outline" aria-expanded="false" hidden>
+          <span class="docs-outline-icon" aria-hidden="true"></span>本页目录
+        </button>
+      </div>
+    </header>
+
+    <div class="docs-layout">
+      <nav class="docs-sidebar" id="docs-sidebar" aria-label="文档导航"></nav>
+      <main class="docs-main" id="main-content" tabindex="-1">
+        <article class="docs-prose">
+          <h1>Katofrp 是什么？我的世界异地联机指南</h1>
+          <p>Katofrp 是一款 Windows 游戏联机工具。用《我的世界》Java 版开房时，只需房主运行 Katofrp，再把软件生成的连接地址发给好友。好友在游戏里粘贴地址，就能从不同网络加入同一个世界。</p>
+
+          <figure>
+            <a class="docs-screenshot" href="media/guides/minecraft/direct-connect.webp" target="_blank" rel="noopener" aria-label="查看大图 Katofrp 复制连接地址和 Minecraft 直接连接界面">
+              <img src="media/guides/minecraft/direct-connect.webp" alt="房主在 Katofrp 复制连接地址，好友将地址粘贴到 Minecraft 的直接连接界面" width="1500" height="660" decoding="async" />
+            </a>
+            <figcaption>Katofrp 1.4.2 界面示例。实际联机时使用房主本次复制的完整地址。</figcaption>
+          </figure>
+
+          <h2 id="how-it-works">Katofrp 如何实现异地联机？</h2>
+          <p>Java 版的「对局域网开放」会在房主电脑上开启一个临时房间。Katofrp 将房间端口映射到联机节点，好友连接节点提供的地址时，游戏流量会转发到房主的世界。想临时和好友玩已有存档，可以直接用游戏内的开房功能。</p>
+
+          <h2 id="before-you-start">开房前需要准备什么？</h2>
+          <ul>
+            <li>房主在开房用的 Windows 电脑上<a href="index.html#download">下载安装 Katofrp</a>。</li>
+            <li>双方使用相同版本的《我的世界》Java 版，并登录拥有 Java 版使用权限的微软账号。</li>
+            <li>玩整合包时，也要统一整合包和模组加载器的版本。</li>
+          </ul>
+
+          <h2 id="host">房主怎么开房？</h2>
+          <h3 id="open-world">开放世界并记下端口</h3>
+          <p>进入单人存档，按 <kbd>Esc</kbd> 选择「对局域网开放」，点击「创建局域网世界」。记下聊天栏显示的游戏端口，并保持世界开启。</p>
+          <figure>
+            <a class="docs-screenshot" href="media/guides/minecraft/open-lan-world.webp" target="_blank" rel="noopener" aria-label="查看大图 Minecraft 开放局域网世界和查看端口">
+              <img src="media/guides/minecraft/open-lan-world.webp" alt="Minecraft 的对局域网开放选项、创建按钮和聊天栏端口提示" width="1500" height="560" loading="lazy" decoding="async" />
+            </a>
+            <figcaption>图中的 <code>25565</code> 是示例，填写本次开房时聊天栏显示的端口。</figcaption>
+          </figure>
+
+          <h3 id="start-katofrp">启动连接并分享地址</h3>
+          <p>打开并登录 Katofrp，在设置中将通道一设为 <strong>TCP</strong>。选一个可用节点，把刚才的端口填进「游戏端口号」，再点「启动连接」。提示「连接成功」后，点「复制连接地址」并发给好友。地址带端口时，连同冒号和端口一起复制。</p>
+          <figure>
+            <a class="docs-screenshot" href="media/guides/minecraft/start-katofrp.webp" target="_blank" rel="noopener" aria-label="查看大图 Katofrp 选择节点、填写端口和启动连接">
+              <img src="media/guides/minecraft/start-katofrp.webp" alt="Katofrp 的节点列表、游戏端口号和启动连接按钮" width="1240" height="700" loading="lazy" decoding="async" />
+            </a>
+            <figcaption>Katofrp 1.4.2 界面示例。节点和按钮位置以当前客户端为准。</figcaption>
+          </figure>
+
+          <h2 id="join">好友怎么加入？</h2>
+          <p>好友在 Java 版的「多人游戏」里选择「直接连接」，把房主发来的完整地址粘贴到服务器地址框，再点「加入服务器」。游玩时房主保持世界和 Katofrp 连接开启，结束后可以断开连接并退出世界。</p>
+
+          <h2 id="faq">常见问题</h2>
+          <h3 id="fixed-port">重新开房后需要改端口吗？</h3>
+          <p>原版游戏重新开放世界后，端口可能变化。以聊天栏的新端口为准，更新 Katofrp 的端口并重新连接。想让端口固定，可以在 PCL 的模组下载页查找「自定义局域网联机」，选择匹配游戏版本和加载器的文件。</p>
+          <figure>
+            <a class="docs-screenshot" href="media/guides/minecraft/lan-mod.webp" target="_blank" rel="noopener" aria-label="查看大图 PCL 中的自定义局域网联机模组">
+              <img src="media/guides/minecraft/lan-mod.webp" alt="PCL 的自定义局域网联机模组下载页，可筛选游戏版本和加载器" width="1624" height="865" loading="lazy" decoding="async" />
+            </a>
+            <figcaption>安装兼容的模组并重启游戏后，可以在开放世界时填写固定端口。</figcaption>
+          </figure>
+
+          <h3 id="timeout">连接超时怎么排查？</h3>
+          <p>先确认房主的世界仍开放、Katofrp 显示「连接成功」，再核对本地端口和好友填写的完整地址。若换了节点，请重新复制并分享新地址。</p>
+
+          <h3 id="login-and-mods">提示无效会话或模组不匹配怎么办？</h3>
+          <ul>
+            <li>无效会话时，退出游戏和启动器，重新登录微软账号，再启动游戏重试。</li>
+            <li>模组不匹配时，核对游戏、整合包和加载器版本，按报错补齐对应的模组。</li>
+          </ul>
+
+          <h3 id="bedrock">基岩版怎么联机？</h3>
+          <p>基岩版有独立的开服流程。查看<a href="minecraft-bedrock.html">我的世界基岩版联机教程</a>，了解支持 RakNet 的专用服务器如何配置 UDP 和分享地址。</p>
+
+          <p class="docs-note">需要专用服务器配置或更多排查步骤，可以查看<a href="minecraft.html">我的世界 Java 版联机教程</a>和<a href="question.html#二-minecraft联机问题">Minecraft 联机问题解答</a>。</p>
+        </article>
+      </main>
+      <nav class="docs-outline" id="docs-outline" aria-label="本页目录" hidden></nav>
+    </div>
+
+    <footer class="docs-footer">
+      <p>Copyright © 2024 <a href="https://www.skykite.net/" target="_blank" rel="noopener">Skykite Team.</a></p>
+      <p>
+        <a href="https://qm.qq.com/q/jhzFDyBPz4" target="_blank" rel="noopener">官方 QQ 群</a> 599075373 ·
+        <a href="https://pd.qq.com/s/gs2gdbhia" target="_blank" rel="noopener">联机 QQ 频道</a> ·
+        <a href="changelog.html">版本更新日志</a> ·
+        <a href="https://s.threatbook.com/report/file/07afe4373e3fda3ee1dd103e693a9e48eb18f257d96c738b3371d3a39ebb2d2f" target="_blank" rel="noopener">软件安全报告</a> ·
+        <a href="terms.html">隐私协议与使用协议</a> · 合作 QQ 2968608803
+      </p>
+      <p data-site-registration hidden></p>
+    </footer>
+  </body>
+</html>
