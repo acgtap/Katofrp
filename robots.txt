@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://katofrp.yunyuan.cloud/sitemap.xml

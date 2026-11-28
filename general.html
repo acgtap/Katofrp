@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>游戏联机通用教程与端口设置 | Katofrp 帮助文档</title>
+    <meta name="description" content="游戏支持按 IP 加入时，按这份通用指南查找端口、选择 TCP 或 UDP，并用 Katofrp 分享好友可用的地址。附双端口和语音模组示例，还有连不上时从房主到好友的快速排查顺序。" />
+    <meta name="keywords" content="Katofrp 通用联机教程, 游戏内网穿透, FRP 游戏联机, TCP 和 UDP 怎么选, 游戏端口查询, 本地端口和远程端口, 游戏公网地址分享, 双端口映射, Minecraft 语音模组端口, 游戏按 IP 加入, 游戏联机排查" />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <link rel="canonical" href="https://katofrp.yunyuan.cloud/general.html" />
+
+    <meta property="og:locale" content="zh_CN" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Katofrp 帮助文档" />
+    <meta property="og:title" content="游戏联机通用教程与端口设置 | Katofrp 帮助文档" />
+    <meta property="og:description" content="游戏支持按 IP 加入时，按这份通用指南查找端口、选择 TCP 或 UDP，并用 Katofrp 分享好友可用的地址。附双端口和语音模组示例，还有连不上时从房主到好友的快速排查顺序。" />
+    <meta property="og:url" content="https://katofrp.yunyuan.cloud/general.html" />
+    <meta property="og:image" content="https://katofrp.yunyuan.cloud/media/docs-share.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Katofrp 帮助文档和粉色 Logo" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="游戏联机通用教程与端口设置 | Katofrp 帮助文档" />
+    <meta name="twitter:description" content="游戏支持按 IP 加入时，按这份通用指南查找端口、选择 TCP 或 UDP，并用 Katofrp 分享好友可用的地址。附双端口和语音模组示例，还有连不上时从房主到好友的快速排查顺序。" />
+    <meta name="twitter:image" content="https://katofrp.yunyuan.cloud/media/docs-share.jpg" />
+    <meta name="twitter:image:alt" content="Katofrp 帮助文档和粉色 Logo" />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "@id": "https://katofrp.yunyuan.cloud/general.html",
+        "url": "https://katofrp.yunyuan.cloud/general.html",
+        "name": "游戏联机通用教程与端口设置 | Katofrp 帮助文档",
+        "description": "游戏支持按 IP 加入时，按这份通用指南查找端口、选择 TCP 或 UDP，并用 Katofrp 分享好友可用的地址。附双端口和语音模组示例，还有连不上时从房主到好友的快速排查顺序。",
+        "inLanguage": "zh-CN",
+        "breadcrumb": {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "首页",
+              "item": "https://katofrp.yunyuan.cloud/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "帮助文档",
+              "item": "https://katofrp.yunyuan.cloud/question.html"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "游戏联机通用说明",
+              "item": "https://katofrp.yunyuan.cloud/general.html"
+            }
+          ]
+        }
+      }
+    </script>
+    <link rel="icon" href="media/lo.png" />
+    <link rel="stylesheet" href="css/docs.css" />
+    <script src="js/docs.js" defer></script>
+    <script src="js/site-footer.js" defer></script>
+  </head>
+  <body>
+    <a class="docs-skip" href="#main-content">跳到正文</a>
+    <header class="docs-header">
+      <div class="docs-header-row">
+        <a class="docs-brand" href="question.html">
+          <img src="media/site-logo.webp" alt="" width="30" height="30" />
+          Katofrp 帮助文档
+        </a>
+        <a class="docs-download" href="index.html#download">下载客户端</a>
+      </div>
+      <div class="docs-toolbar">
+        <button type="button" aria-controls="docs-sidebar" aria-expanded="false" hidden>
+          <span class="docs-menu-icon" aria-hidden="true"></span>菜单
+        </button>
+        <button type="button" aria-controls="docs-outline" aria-expanded="false" hidden>
+          <span class="docs-outline-icon" aria-hidden="true"></span>本页目录
+        </button>
+      </div>
+    </header>
+
+    <div class="docs-layout">
+      <nav class="docs-sidebar" id="docs-sidebar" aria-label="文档导航"></nav>
+      <main class="docs-main" id="main-content" tabindex="-1">
+        <article class="docs-prose">
+          <h1>游戏联机通用说明</h1>
+          <p>对于支持「按 IP 加入」或「添加服务器」的游戏，房主可以用 Katofrp 转发游戏的本地端口，再把公网连接地址发给好友。</p>
+
+          <h2 id="port">确认游戏的端口和协议</h2>
+          <ol>
+            <li>在房主电脑上先开启游戏的多人房间或专用服务器。</li>
+            <li>从游戏提示、服务器日志或配置文件查到实际监听端口，并核对使用 TCP 还是 UDP。</li>
+            <li>在同一台 Windows 电脑上登录 Katofrp。选节点，在设置中匹配通道一的协议，在首页填本地端口，再点「启动连接」。</li>
+          </ol>
+          <p>通过 Katofrp 加入时，好友通常要在游戏里手动填地址。游戏只提供局域网搜索或平台邀请码时，请使用游戏支持的联机方式。</p>
+
+          <h2 id="address">分享远程地址和端口</h2>
+          <p>「连接成功」后，复制游戏连接地址。非 Minecraft Java 游戏可以优先使用「连接信息」里的「原始地址」。</p>
+          <p>例如，游戏本地端口是 <code>7777</code>，客户端给出的地址是 <code>203.0.113.20:40210</code>，好友用的远程端口就是 <code>40210</code>。游戏只给出一个输入框时填完整地址，地址和端口各有一栏时拆开填。</p>
+
+          <h2 id="two-ports">需要两个端口时</h2>
+          <p>例如 Minecraft Java 游戏端口走 TCP，语音模组端口走 UDP。普通版用英文逗号隔开两个本地端口，如 <code>25565,24454</code>，并在设置里分别指定两个通道的协议。高级版在设置中启用第二端口后，在联机页分别填写。</p>
+          <p>打开「连接信息」查看每条通道对应的远程端口，分别提供给游戏和语音服务。详见<a href="question.html#15-简单语音聊天的设置教程">简单语音聊天设置</a>。</p>
+
+          <h2 id="troubleshooting">连不上时按顺序检查</h2>
+          <ol>
+            <li><strong>房主本机。</strong>确认房间已进入可联机状态，游戏端口实际监听。程序被系统拦截时，检查游戏或服务端对应的防火墙规则。</li>
+            <li><strong>Katofrp。</strong>核对本地端口、协议和节点状态。如果游戏重开后端口更换，请更新端口再连接。</li>
+            <li><strong>好友的游戏。</strong>核对最新地址、远程端口、游戏版本和模组。仅向参与联机的朋友分享地址，结束后断开连接。</li>
+          </ol>
+          <p>如果需要其他游戏的玩法示例，可查看<a href="starve.html">饥荒联机说明</a>或<a href="articles.html">其他教程文章</a>。</p>
+        </article>
+      </main>
+      <nav class="docs-outline" id="docs-outline" aria-label="本页目录" hidden></nav>
+    </div>
+
+    <footer class="docs-footer">
+      <p>Copyright © 2024 <a href="https://www.skykite.net/" target="_blank" rel="noopener">Skykite Team.</a></p>
+      <p>
+        <a href="https://qm.qq.com/q/jhzFDyBPz4" target="_blank" rel="noopener">官方 QQ 群</a> 599075373 ·
+        <a href="https://pd.qq.com/s/gs2gdbhia" target="_blank" rel="noopener">联机 QQ 频道</a> ·
+        <a href="https://afdian.com/a/seeyouagain" target="_blank" rel="noopener">赞助支持我们</a> ·
+        <a href="changelog.html">版本更新日志</a> ·
+        <a href="https://s.threatbook.com/report/file/07afe4373e3fda3ee1dd103e693a9e48eb18f257d96c738b3371d3a39ebb2d2f" target="_blank" rel="noopener">软件安全报告</a> ·
+        <a href="terms.html">隐私协议与使用协议</a> · 合作 QQ 2968608803
+      </p>
+      <p data-site-registration hidden></p>
+    </footer>
+  </body>
+</html>
