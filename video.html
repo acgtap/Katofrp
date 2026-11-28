@@ -14,24 +14,25 @@
     <link rel="apple-touch-icon" type="image/x-icon" href="media/lo.png" />
     <link href="https://cdn.bootcdn.net/ajax/libs/twitter-bootstrap/4.3.1/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="css/index.css" />
+    <script src="js/site-footer.js" defer></script>
     <style>
       .video-list {
         padding: 50px 0;
       }
-      
+
       .video-container {
         width: 100%;
         max-width: 1200px;
         margin: 0 auto;
         padding: 20px;
       }
-      
+
       .video-title {
         font-weight: 700;
         text-align: center;
         margin-bottom: 40px;
       }
-      
+
       .video-card {
         background-color: rgba(255, 255, 255, 0.8);
         border-radius: 10px;
@@ -40,18 +41,18 @@
         box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
         transition: all 0.3s ease;
       }
-      
+
       .video-card:hover {
         transform: translateY(-5px);
         box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
       }
-      
+
       .video-header h3 {
         font-weight: 600;
         margin-bottom: 15px;
         font-size: 18px;
       }
-      
+
       .bilibili-link {
         display: inline-block;
         margin-bottom: 10px;
@@ -63,13 +64,13 @@
         font-size: 14px;
         transition: all 0.2s;
       }
-      
+
       .bilibili-link:hover {
         background-color: #e85a82;
         color: #fff;
         text-decoration: none;
       }
-      
+
       .incentive-section {
         background-color: rgba(255, 255, 255, 0.9);
         border-radius: 10px;
@@ -78,18 +79,18 @@
         text-align: center;
         box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
       }
-      
+
       .incentive-section h3 {
         font-weight: 700;
         margin-bottom: 15px;
         color: #333;
       }
-      
+
       .incentive-section p {
         font-size: 16px;
         color: #555;
       }
-      
+
       .incentive-section .qq-number {
         color: #fb7299;
         font-weight: 600;
@@ -103,7 +104,7 @@
         overflow: hidden;
         border-radius: 8px;
       }
-      
+
       .video-wrapper iframe {
         position: absolute;
         top: 0;
@@ -116,71 +117,59 @@
   </head>
   <body>
     <div id="wallpaper"></div>
-    <div class="top">
-      <div class="top">
-        <div class="container">
-          <nav class="navbar navbar-expand-lg navbar-light">
-            <a class="navbar-brand" href="/"
-              ><div class="logo">Katofrp</div></a
-            >
-            <button
-              class="navbar-toggler"
-              type="button"
-              data-toggle="collapse"
-              data-target="#navbarNavDropdown"
-              aria-controls="navbarNavDropdown"
-              aria-expanded="false"
-              aria-label="Toggle navigation"
-            >
-              <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse" id="navbarNavDropdown">
-              <ul class="navbar-nav ml-auto">
-                <li class="navber-item" data-path="/frp/">
-                  <a href="/">首页</a>
-                </li>
-                <li class="navber-item" data-path="/frp/articles/">
-                  <a  target="_blank" href="articles.html">文章教程</a>
-                </li>
-                <li class="navber-item active" data-path="/frp/video/">
-                  <a target="_blank" href="video.html">视频教程</a>
-                </li>
-                <li class="navber-item" data-path="/frp/manual/">
-                  <a target="_blank" href="/question.html">常见问题解答</a>
-                </li>
-                <li class="navber-item" data-path="/frp/manual/">
-                  <a target="_blank" href="https://cloud.tanggaoyun.cn/aff/YNYAOMNZ">MC面板云服</a>
-                </li>
-                <li class="navber-item" data-path="/frp/history/">
-                  <a target="_blank" href="https://qm.qq.com/q/AGIm3K3ziK">官群</a>
-                </li>
-                <li class="navber-item">
-                  <a target="_blank" href="https://afdian.com/a/seeyouagain" target="_blank">爱发电</a>
-                </li>
-              </ul>
-            </div>
-          </nav>
-        </div>
-        <script>
-          $(function () {
-            $('nav\x20li')['each'](function (_0x3f46fc, _0x4bd663) {
-              if (
-                $(_0x4bd663)['data']('path') === window['location']['pathname']
-              ) {
-                $(_0x4bd663)['addClass']('active')
-              } else {
-                $(_0x4bd663)['removeClass']('active')
-              }
-            })
-          })
-        </script>
+        <div class="top">
+      <div class="container">
+        <nav class="navbar navbar-expand-lg navbar-light">
+          <a class="navbar-brand" href="/"
+            ><div class="logo">Katofrp</div></a
+          >
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-toggle="collapse"
+            data-target="#navbarNavDropdown"
+            aria-controls="navbarNavDropdown"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarNavDropdown">
+            <ul class="navbar-nav ml-auto">
+              <li class="navber-item active" data-path="/frp/">
+                <a href="/">首页</a>
+              </li>
+              <li class="navber-item" data-path="/frp/articles/">
+                <a target="_blank" href="articles.html">文章教程</a>
+              </li>
+              <li class="navber-item" data-path="/frp/manual/">
+                <a target="_blank" href="question.html">常见问题解答</a>
+              </li>
+              <li class="navber-item" data-path="/frp/articles/">
+                <a target="_blank" href="video.html">视频教程</a>
+              </li>
+              <li class="navber-item" data-path="/frp/manual/">
+                <a target="_blank" rel="noopener" href="https://game.yunyuan.cloud/auth/register?ref=REF6DBD76CD" title="在云鸢联机平台开设 Minecraft 云服务器，并通过网页面板管理。">MC面板云服</a>
+              </li>
+              <li class="navber-item" data-path="/frp/history/">
+                <a target="_blank" href="https://qm.qq.com/q/AGIm3K3ziK">官群</a>
+              </li>
+              <li class="navber-item" data-path="/frp/history/">
+                <a target="_blank" href="https://pd.qq.com/s/gs2gdbhia">QQ频道</a>
+              </li>
+              <!-- <li class="navber-item">
+                <a href="https://www.coze.cn/store/agent/7540617672967422004?bot_id=true&bid=6ha49se8g700r" target="_blank">AI联机问题解决（测试）</a>
+              </li> -->
+            </ul>
+          </div>
+        </nav>
       </div>
     </div>
 
     <div class="video-list" style="margin-top: 50px;">
       <div class="video-container">
         <h2 class="video-title">视频教程</h2>
-        
+
         <!-- 视频1 -->
         <div class="video-card">
           <a class="bilibili-link" href="https://www.bilibili.com/video/BV1Bv421y7MU" target="_blank">🔗 访问B站高清视频</a>
@@ -202,7 +191,7 @@
             <iframe src="//player.bilibili.com/player.html?isOutside=true&aid=113216193630397&bvid=BV1zWxieWEWS&cid=26051022824&p=1" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"></iframe>
           </div>
         </div>
-        
+
         <!-- 视频3 -->
         <div class="video-card">
           <a class="bilibili-link" href="https://www.bilibili.com/video/BV1eq8azGEZH" target="_blank">🔗 访问B站高清视频</a>
@@ -213,7 +202,7 @@
             <iframe src="//player.bilibili.com/player.html?isOutside=true&aid=114922050555890&bvid=BV1eq8azGEZH&cid=31304845086&p=1" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"></iframe>
           </div>
         </div>
-        
+
         <!-- 视频4 -->
         <div class="video-card">
           <a class="bilibili-link" href="https://www.bilibili.com/video/BV1Fy421i7ss" target="_blank">🔗 访问B站高清视频</a>
@@ -224,31 +213,36 @@
             <iframe src="//player.bilibili.com/player.html?isOutside=true&aid=1551881611&bvid=BV1Fy421i7ss&cid=1471461463&p=1" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"></iframe>
           </div>
         </div>
-        
+
         <!-- 视频激励计划 -->
         <div class="incentive-section">
           <h3>🎬 视频激励计划</h3>
           <p>制作KatoFrp相关视频可获得激励奖励！</p>
           <p>详情请添加QQ：<span class="qq-number">2968608803</span> 了解</p>
         </div>
-         
+
       </div>
     </div>
 
-    <footer>
+        <footer>
       <div class="copyright" style="text-align: center;">
+      <!--  <img src="https://counter.katomegumi.net/get/@katofrp" style="text-align: center;margin-top: 15px;" alt="katolan" id="footer-logo"/> -->
         <p>
-          记住我们的官方网站：<a href="https://www.frp.moe" target="_blank">frp.moe</a> <br/>
+          <!-- 记住我们的官方网站：<a href="https://www.frp.moe" target="_blank">frp.moe</a> <br/> -->
             任何使用问题可以加入<a href="https://qm.qq.com/q/jhzFDyBPz4" target="_blank">官方QQ群</a>：599075373 <br />
-          Copyright&nbsp;©&nbsp;2024&nbsp;<a
-            href="https://www.katomegumi.net/"
+         Copyright&nbsp;©&nbsp;2024&nbsp;<a
+            href="https://www.skykite.net/"
             target="_blank"
-            >Katomegumi</a
+            >Skykite Team.</a
           >,&nbsp;All&nbsp;rights&nbsp;reserved.<br />
-            <a href="https://afdian.com/a/seeyouagain" target="_blank">赞助我们</a>|
-            <a href="https://www.katomegumi.net" target="_blank">惠惠的实验室</a>|
-          <a href="https://s.threatbook.com/report/file/07afe4373e3fda3ee1dd103e693a9e48eb18f257d96c738b3371d3a39ebb2d2f" target="_blank">微步软件安全报告</a>
+            <a href="https://afdian.com/a/seeyouagain" target="_blank">赞助支持我们</a> |
+            <a href="changelog.html" target="_blank">版本更新日志</a> |
+          <a href="https://s.threatbook.com/report/file/07afe4373e3fda3ee1dd103e693a9e48eb18f257d96c738b3371d3a39ebb2d2f" target="_blank">微步软件安全报告</a> |
+            <a href="./terms.html" target="_blank">隐私协议与使用协议</a>
+          | <a href="https://pd.qq.com/s/gs2gdbhia" target="_blank"> 联机QQ频道</a> | 合作QQ：2968608803
+            <!-- <a href="https://www.frp.moe/privacy.html" target="_blank">隐私政策</a> -->
         </p>
+        <p data-site-registration hidden></p>
       </div>
     </footer>
     <script src="https://cdn.bootcdn.net/ajax/libs/jquery/3.4.1/jquery.min.js"></script>

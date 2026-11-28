@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>我的世界基岩版联机教程与 UDP 开服 | Katofrp 帮助文档</title>
+    <meta name="description" content="用 Katofrp 快速配置支持 RakNet 的《我的世界》基岩版专用服务器。照着步骤检查 BDS 版本、填写 UDP 19132 并分享地址，好友按示例添加服务器。遇到 NetherNet 可先查兼容说明。" />
+    <meta name="keywords" content="我的世界基岩版联机, Minecraft Bedrock 联机, 基岩版专用服务器, BDS 开服, Bedrock Dedicated Server, 基岩版 RakNet, Minecraft NetherNet, UDP 19132 端口, 基岩版添加服务器, Minecraft 基岩版内网穿透, Katofrp 基岩版" />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <link rel="canonical" href="https://katofrp.yunyuan.cloud/minecraft-bedrock.html" />
+
+    <meta property="og:locale" content="zh_CN" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Katofrp 帮助文档" />
+    <meta property="og:title" content="我的世界基岩版联机教程与 UDP 开服 | Katofrp 帮助文档" />
+    <meta property="og:description" content="用 Katofrp 快速配置支持 RakNet 的《我的世界》基岩版专用服务器。照着步骤检查 BDS 版本、填写 UDP 19132 并分享地址，好友按示例添加服务器。遇到 NetherNet 可先查兼容说明。" />
+    <meta property="og:url" content="https://katofrp.yunyuan.cloud/minecraft-bedrock.html" />
+    <meta property="og:image" content="https://katofrp.yunyuan.cloud/media/docs-share.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Katofrp 帮助文档和粉色 Logo" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="我的世界基岩版联机教程与 UDP 开服 | Katofrp 帮助文档" />
+    <meta name="twitter:description" content="用 Katofrp 快速配置支持 RakNet 的《我的世界》基岩版专用服务器。照着步骤检查 BDS 版本、填写 UDP 19132 并分享地址，好友按示例添加服务器。遇到 NetherNet 可先查兼容说明。" />
+    <meta name="twitter:image" content="https://katofrp.yunyuan.cloud/media/docs-share.jpg" />
+    <meta name="twitter:image:alt" content="Katofrp 帮助文档和粉色 Logo" />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "@id": "https://katofrp.yunyuan.cloud/minecraft-bedrock.html",
+        "url": "https://katofrp.yunyuan.cloud/minecraft-bedrock.html",
+        "name": "我的世界基岩版联机教程与 UDP 开服 | Katofrp 帮助文档",
+        "description": "用 Katofrp 快速配置支持 RakNet 的《我的世界》基岩版专用服务器。照着步骤检查 BDS 版本、填写 UDP 19132 并分享地址，好友按示例添加服务器。遇到 NetherNet 可先查兼容说明。",
+        "inLanguage": "zh-CN",
+        "breadcrumb": {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "首页",
+              "item": "https://katofrp.yunyuan.cloud/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "帮助文档",
+              "item": "https://katofrp.yunyuan.cloud/question.html"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "我的世界基岩版联机教程",
+              "item": "https://katofrp.yunyuan.cloud/minecraft-bedrock.html"
+            }
+          ]
+        },
+        "mainEntity": {
+          "@type": "TechArticle",
+          "headline": "我的世界基岩版联机教程与 UDP 开服",
+          "image": "https://katofrp.yunyuan.cloud/media/docs-share.jpg",
+          "inLanguage": "zh-CN",
+          "mainEntityOfPage": {
+            "@id": "https://katofrp.yunyuan.cloud/minecraft-bedrock.html"
+          }
+        }
+      }
+    </script>
+    <link rel="icon" href="media/lo.png" />
+    <link rel="stylesheet" href="css/docs.css" />
+    <script src="js/docs.js" defer></script>
+    <script src="js/site-footer.js" defer></script>
+  </head>
+  <body>
+    <a class="docs-skip" href="#main-content">跳到正文</a>
+    <header class="docs-header">
+      <div class="docs-header-row">
+        <a class="docs-brand" href="question.html">
+          <img src="media/site-logo.webp" alt="" width="30" height="30" />
+          Katofrp 帮助文档
+        </a>
+        <a class="docs-download" href="index.html#download">下载客户端</a>
+      </div>
+      <div class="docs-toolbar">
+        <button type="button" aria-controls="docs-sidebar" aria-expanded="false" hidden>
+          <span class="docs-menu-icon" aria-hidden="true"></span>菜单
+        </button>
+        <button type="button" aria-controls="docs-outline" aria-expanded="false" hidden>
+          <span class="docs-outline-icon" aria-hidden="true"></span>本页目录
+        </button>
+      </div>
+    </header>
+
+    <div class="docs-layout">
+      <nav class="docs-sidebar" id="docs-sidebar" aria-label="文档导航"></nav>
+      <main class="docs-main" id="main-content" tabindex="-1">
+        <article class="docs-prose">
+          <h1>我的世界基岩版联机教程</h1>
+          <p>下文适用于仍支持 RakNet 连接的基岩版专用服务器与游戏版本。房主和好友需要使用彼此兼容的基岩版版本。</p>
+          <dl class="docs-facts">
+            <div><dt>连接类型</dt><dd>UDP</dd></div>
+            <div><dt>默认本地端口（IPv4）</dt><dd><code>19132</code></dd></div>
+          </dl>
+
+          <h2 id="compatibility">先确认服务端协议</h2>
+          <p class="docs-note">新版 NetherNet 服务端需要可信 HTTPS 域名和使用同一远程端口的 TCP、UDP 转发。Katofrp 客户端的游戏端口映射目前无法完成这套配置。使用这类版本时，可通过游戏内邀请联机，或查阅<a href="https://doc.natfrp.com/game/mc/bedrock.html" target="_blank" rel="noopener">新版 NetherNet 开服指南</a>。</p>
+
+          <h2 id="host">房主启动服务器</h2>
+          <ol>
+            <li>准备支持 RakNet 且与游戏版本相匹配的 Windows 基岩版专用服务器（BDS）。</li>
+            <li>解压服务端，查看 <code>server.properties</code> 中的 <code>server-port</code>。默认值为 <code>19132</code>，改过端口时记下实际值。</li>
+            <li>运行 <code>bedrock_server.exe</code>，等控制台出现 <code>Server started</code>。保持账号验证开启，需要限制加入时使用白名单并添加朋友的玩家名。</li>
+          </ol>
+
+          <h2 id="katofrp">配置 Katofrp</h2>
+          <p>在开服电脑上登录 Katofrp，把「设置」中的「通道一连接类型」设为 <strong>UDP</strong>。选支持 UDP 的节点，填写服务端本地端口并启动连接。成功后打开「连接信息」，把「原始地址」发给好友。</p>
+
+          <h2 id="join">好友添加服务器</h2>
+          <p>在支持添加自定义服务器的基岩版客户端中，打开「游戏」→「服务器」→「添加服务器」。名称可以自定，地址与端口要分开填写。例如原始地址为 <code>203.0.113.20:40210</code>，地址填 <code>203.0.113.20</code>，端口填 <code>40210</code>，然后保存并加入。</p>
+          <p>连不上时先检查版本和协议、房主的服务器窗口以及节点是否支持 UDP。如果提示未获准加入，请房主核对服务端白名单。</p>
+
+          <h2 id="references">参考资料</h2>
+          <ul>
+            <li><a href="https://doc.natfrp.com/offtopic/mc-bedrock-server.html" target="_blank" rel="noopener">基岩版 RakNet 开服指南</a></li>
+            <li><a href="https://learn.microsoft.com/en-us/minecraft/creator/documents/bedrockserver/server-properties" target="_blank" rel="noopener">Minecraft 官方服务端配置说明</a></li>
+          </ul>
+        </article>
+      </main>
+      <nav class="docs-outline" id="docs-outline" aria-label="本页目录" hidden></nav>
+    </div>
+
+    <footer class="docs-footer">
+      <p>Copyright © 2024 <a href="https://www.skykite.net/" target="_blank" rel="noopener">Skykite Team.</a></p>
+      <p>
+        <a href="https://qm.qq.com/q/jhzFDyBPz4" target="_blank" rel="noopener">官方 QQ 群</a> 599075373 ·
+        <a href="https://pd.qq.com/s/gs2gdbhia" target="_blank" rel="noopener">联机 QQ 频道</a> ·
+        <a href="https://afdian.com/a/seeyouagain" target="_blank" rel="noopener">赞助支持我们</a> ·
+        <a href="changelog.html">版本更新日志</a> ·
+        <a href="https://s.threatbook.com/report/file/07afe4373e3fda3ee1dd103e693a9e48eb18f257d96c738b3371d3a39ebb2d2f" target="_blank" rel="noopener">软件安全报告</a> ·
+        <a href="terms.html">隐私协议与使用协议</a> · 合作 QQ 2968608803
+      </p>
+      <p data-site-registration hidden></p>
+    </footer>
+  </body>
+</html>

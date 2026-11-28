@@ -1,376 +1,143 @@
 <!DOCTYPE html>
-<html>
+<html lang="zh-CN">
   <head>
     <meta charset="utf-8" />
-    <title>泰拉瑞亚联机 使用KatoFrp客户端 - 快速简单的泰拉瑞亚游戏联机工具</title>
-    <meta
-      name="keywords"
-      content="泰拉瑞亚联机,Terraria,泰拉瑞亚多人游戏,泰拉瑞亚内网映射,泰拉瑞亚服务器,katofrp,katofrp泰拉瑞亚联机,frp,内网穿透,端口映射,frp游戏联机,泰拉瑞亚好友联机"
-    />
-    <meta
-      name="description"
-      content="KatoFrp是一个快速简单的泰拉瑞亚游戏联机工具，提供图形化操作界面，让你和好友轻松开始泰拉瑞亚联机冒险。"
-    />
-    <meta
-      name="viewport"
-      content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no"
-    />
-    <meta name="theme-color" content="#4a90d9" />
-    <link rel="shortcut icon" type="image/x-icon" href="media/lo.png" />
-    <link rel="apple-touch-icon" type="image/x-icon" href="media/lo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>泰拉瑞亚联机教程与 IP 开服 | Katofrp 帮助文档</title>
+    <meta name="description" content="跟着简明步骤用 Katofrp 开泰拉瑞亚多人房间。教程涵盖游戏内开服和专用服务器，说明 TCP 7777、服务器地址和端口怎么填，附卡在「正在发现服务器」时的检查方法。" />
+    <meta name="keywords" content="泰拉瑞亚联机, Terraria 开服, 泰拉瑞亚通过 IP 加入, 泰拉瑞亚异地联机, TerrariaServer 专用服务器, 泰拉瑞亚多人模式, tModLoader 联机, TCP 7777 端口, 泰拉瑞亚正在发现服务器, Katofrp 泰拉瑞亚, 泰拉瑞亚内网穿透" />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <link rel="canonical" href="https://katofrp.yunyuan.cloud/terraria.html" />
 
-    <link
-      href="https://cdn.bootcdn.net/ajax/libs/twitter-bootstrap/4.3.1/css/bootstrap.min.css"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="css/index.css" />
-    <style>
-      .screen img {
-        height: 400px;
-        border-radius: 11px;
-        box-shadow: burlywood;
+    <meta property="og:locale" content="zh_CN" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Katofrp 帮助文档" />
+    <meta property="og:title" content="泰拉瑞亚联机教程与 IP 开服 | Katofrp 帮助文档" />
+    <meta property="og:description" content="跟着简明步骤用 Katofrp 开泰拉瑞亚多人房间。教程涵盖游戏内开服和专用服务器，说明 TCP 7777、服务器地址和端口怎么填，附卡在「正在发现服务器」时的检查方法。" />
+    <meta property="og:url" content="https://katofrp.yunyuan.cloud/terraria.html" />
+    <meta property="og:image" content="https://katofrp.yunyuan.cloud/media/docs-share.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Katofrp 帮助文档和粉色 Logo" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="泰拉瑞亚联机教程与 IP 开服 | Katofrp 帮助文档" />
+    <meta name="twitter:description" content="跟着简明步骤用 Katofrp 开泰拉瑞亚多人房间。教程涵盖游戏内开服和专用服务器，说明 TCP 7777、服务器地址和端口怎么填，附卡在「正在发现服务器」时的检查方法。" />
+    <meta name="twitter:image" content="https://katofrp.yunyuan.cloud/media/docs-share.jpg" />
+    <meta name="twitter:image:alt" content="Katofrp 帮助文档和粉色 Logo" />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "@id": "https://katofrp.yunyuan.cloud/terraria.html",
+        "url": "https://katofrp.yunyuan.cloud/terraria.html",
+        "name": "泰拉瑞亚联机教程与 IP 开服 | Katofrp 帮助文档",
+        "description": "跟着简明步骤用 Katofrp 开泰拉瑞亚多人房间。教程涵盖游戏内开服和专用服务器，说明 TCP 7777、服务器地址和端口怎么填，附卡在「正在发现服务器」时的检查方法。",
+        "inLanguage": "zh-CN",
+        "breadcrumb": {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "首页",
+              "item": "https://katofrp.yunyuan.cloud/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "帮助文档",
+              "item": "https://katofrp.yunyuan.cloud/question.html"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "泰拉瑞亚联机教程",
+              "item": "https://katofrp.yunyuan.cloud/terraria.html"
+            }
+          ]
+        },
+        "mainEntity": {
+          "@type": "TechArticle",
+          "headline": "泰拉瑞亚联机教程与 IP 开服",
+          "image": "https://katofrp.yunyuan.cloud/media/docs-share.jpg",
+          "inLanguage": "zh-CN",
+          "mainEntityOfPage": {
+            "@id": "https://katofrp.yunyuan.cloud/terraria.html"
+          }
+        }
       }
-      #wallpaper {
-        background: url('https://uapis.cn/static/uploads/9bc629d0c4_4Ds50j6Bapeb.webp') center/cover no-repeat fixed !important;
-      }
-      #wallpaper::after {
-        content: '';
-        position: fixed;
-        top: 0;
-        left: 0;
-        width: 100%;
-        height: 100%;
-        background: rgba(0, 0, 0, 0.4);
-        z-index: -1;
-      }
-      .top, .banner, .banner-slogan h1, .banner-slogan h2, .banner-edit p, .banner-feature span {
-        color: #fff !important;
-        text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
-      }
-      .navbar-light .navbar-nav .nav-link, .navber-item a {
-        color: #fff !important;
-        text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.8);
-      }
-      .logo {
-        color: #fff !important;
-        text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
-      }
-      /* 内容区域文字样式 */
-      .introduce .info h2, .introduce .info p, .introduce .info strong {
-        color: #fff !important;
-        text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
-      }
-      .centerline h2 {
-        color: #fff !important;
-        text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
-      }
-      /* 底部footer样式 */
-      footer, footer p, footer a {
-        color: #fff !important;
-        text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.8);
-      }
-      footer a:hover {
-        color: #7dd3fc !important;
-      }
-    </style>
+    </script>
+    <link rel="icon" href="media/lo.png" />
+    <link rel="stylesheet" href="css/docs.css" />
+    <script src="js/docs.js" defer></script>
+    <script src="js/site-footer.js" defer></script>
   </head>
   <body>
-    <div id="wallpaper"></div>
-    <div class="top"></div>
-      <div class="top">
-        <div class="container">
-          <nav class="navbar navbar-expand-lg navbar-light">
-            <a class="navbar-brand" href="/"><div class="logo">Katofrp</div></a>
-            <button
-              class="navbar-toggler"
-              type="button"
-              data-toggle="collapse"
-              data-target="#navbarNavDropdown"
-              aria-controls="navbarNavDropdown"
-              aria-expanded="false"
-              aria-label="Toggle navigation"
-            >
-              <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse" id="navbarNavDropdown">
-              <ul class="navbar-nav ml-auto">
-                <li class="navber-item active" data-path="/terraria.html">
-                  <a href="/terraria.html">Katofrp泰拉瑞亚联机</a>
-                </li>
-                <li class="navber-item" data-path="/frp/manual/">
-                  <a
-                    href="/question.html"
-                    >联机常见问题解答</a
-                  >
-                </li>
-                <li class="navber-item" data-path="/frp/manual/">
-                  <a href="https://cloud.tanggaoyun.cn/aff/YNYAOMNZ"
-                    >游戏面板云服</a
-                  >
-                </li>
-                <li class="navber-item" data-path="/frp/">
-                  <a href="/">Katofrp首页</a>
-                </li>
-                <li class="navber-item" data-path="/frp/history/">
-                  <a href="https://qm.qq.com/q/2oqKFNmTI8">联机问题官群</a>
-                </li>
-              </ul>
-            </div>
-          </nav>
-        </div>
-        <script>
-          $(function () {
-            $('nav\x20li')['each'](function (_0x3f46fc, _0x4bd663) {
-              if (
-                $(_0x4bd663)['data']('path') === window['location']['pathname']
-              ) {
-                $(_0x4bd663)['addClass']('active')
-              } else {
-                $(_0x4bd663)['removeClass']('active')
-              }
-            })
-          })
-        </script>
+    <a class="docs-skip" href="#main-content">跳到正文</a>
+    <header class="docs-header">
+      <div class="docs-header-row">
+        <a class="docs-brand" href="question.html">
+          <img src="media/site-logo.webp" alt="" width="30" height="30" />
+          Katofrp 帮助文档
+        </a>
+        <a class="docs-download" href="index.html#download">下载客户端</a>
       </div>
+      <div class="docs-toolbar">
+        <button type="button" aria-controls="docs-sidebar" aria-expanded="false" hidden>
+          <span class="docs-menu-icon" aria-hidden="true"></span>菜单
+        </button>
+        <button type="button" aria-controls="docs-outline" aria-expanded="false" hidden>
+          <span class="docs-outline-icon" aria-hidden="true"></span>本页目录
+        </button>
+      </div>
+    </header>
+
+    <div class="docs-layout">
+      <nav class="docs-sidebar" id="docs-sidebar" aria-label="文档导航"></nav>
+      <main class="docs-main" id="main-content" tabindex="-1">
+        <article class="docs-prose">
+          <h1>泰拉瑞亚联机教程</h1>
+          <p>房主使用游戏内的多人模式开服，或运行泰拉瑞亚专用服务器。原版玩家保持游戏版本一致，使用 tModLoader 时也要核对模组和加载器版本。</p>
+          <dl class="docs-facts">
+            <div><dt>连接类型</dt><dd>TCP</dd></div>
+            <div><dt>默认本地端口</dt><dd><code>7777</code></dd></div>
+          </dl>
+
+          <h2 id="host">房主开启多人世界</h2>
+          <ol>
+            <li>在泰拉瑞亚主菜单选择「多人模式」→「开服并开始游戏」。</li>
+            <li>选择角色和世界。端口使用默认 <code>7777</code> 或自己设置的端口，按需设置服务器密码。</li>
+            <li>等房主进入世界后再启动 Katofrp。如果是独立运行 <code>TerrariaServer</code>，请使用控制台启动时指定的端口。</li>
+          </ol>
+
+          <h2 id="katofrp">配置 Katofrp</h2>
+          <p>在房主电脑登录 Katofrp，把「通道一连接类型」设为 <strong>TCP</strong>。选择节点并填实际本地端口，点「启动连接」。打开「连接信息」，把「原始地址」发给好友。</p>
+
+          <h2 id="join">好友按 IP 加入</h2>
+          <p>选择「多人模式」→「通过 IP 加入」，先选角色，再按游戏提示分别填写服务器地址和端口。例如原始地址为 <code>203.0.113.20:40210</code>，在 IP 框填 <code>203.0.113.20</code>，在端口框填 <code>40210</code>。有服务器密码时按提示输入。</p>
+          <p>卡在「正在发现服务器」时，先确认房主已经进入多人世界，然后检查地址栏和端口栏是否分别填写，并核对游戏和 tModLoader 版本。</p>
+
+          <h2 id="references">参考资料</h2>
+          <p><a href="https://doc.natfrp.com/game/terraria.html" target="_blank" rel="noopener">泰拉瑞亚联机穿透指南</a></p>
+        </article>
+      </main>
+      <nav class="docs-outline" id="docs-outline" aria-label="本页目录" hidden></nav>
     </div>
-    <div class="middle">
-      <div class="banner">
-        <div class="banner-box">
-          <div class="left">
-            <div class="banner-slogan">
-              <h1>Katofrp</h1>
-              <h2>泰拉瑞亚（Terraria）轻松游戏联机工具</h2>
-            </div>
-            <div class="banner-feature">
-              <span><img src="media/yes.svg" />轻巧免费无广告</span>
-              <span><img src="media/yes.svg" />图形化操作界面</span>
-              <span><img src="media/yes.svg" />最快最低延迟</span>
-            </div>
-            <a
-              class="btn"
-              href="https://wwfj.lanzoul.com/b0sx3i3gh"
-              target="_blank"
-              >立即下载</a
-            >
-            <div class="banner-edit">
-              <p>
-                <strong style="user-select: text;"><h6>下载链接密码：etq9</h6></strong><br/>
-                版本：1.3.6<span>|</span>日期：2025年9月16日<span>|</span>大小：5.41MB<br />支持平台：Win10/11 x64
-              </p>
-            </div>
-          </div>
-          <div class="right" style="">
-            <img
-              class="banner-thumbnail"
-              src="https://tse1-mm.cn.bing.net/th/id/OIP-C.wg5GdaWvute38psDdeRjHwHaEJ?w=261&h=180&c=7&r=0&o=7&dpr=2&pid=1.7&rm=3"
-              alt="泰拉瑞亚联机"
-            />
-          </div>
-        </div>
-      </div>
 
-      <div class="introduce bg">
-        <div class="introduce-box">
-          <div class="preview">
-            <img
-              src="https://tse4-mm.cn.bing.net/th/id/OIP-C.oyN8-Hpae83wQKnbgO0jZQHaEK?w=318&h=180&c=7&r=0&o=7&dpr=2&pid=1.7&rm=3"
-              alt="泰拉瑞亚联机功能"
-            />
-          </div>
-          <div class="info">
-            <h2>通过 Katofrp 服务可以做什么？</h2>
-            <p>
-              ⚔️ 与你的好友简单快速开始泰拉瑞亚联机！！ <br /><br />
-              🤩 Katofrp
-              可以帮助您轻松地实现内网穿透，从而<strong>远距离与好友一起探索冒险</strong>。
-              <br /><br />
-              🚀 只需房主点击 <strong>一键联机</strong><br /><br />
-              😍
-              基于Frp实现,它体积轻量但功能强大，支持<strong>TCP、UDP</strong>等众多协议<br /><br />
-            </p>
-          </div>
-        </div>
-      </div>
-
-      <div class="introduce bg">
-        <div class="introduce-box">
-          <div class="info">
-            <h2>我如何创建联机房间？</h2>
-            <p>
-              1.打开泰拉瑞亚（Terraria）游戏，在主菜单选择"多人游戏"。
-            </p>
-            <p>
-              2.选择"主机并游玩"，然后选择一个角色和世界。
-            </p>
-            <p>
-              3.泰拉瑞亚默认端口为 <strong>7777</strong>。
-            </p>
-            <p>
-              4.打开KatoFrp客户端，输入端口号 7777，点击"连接服务器"按钮。
-            </p>
-            <p>
-              5.将生成的连接地址分享给好友即可。
-            </p>
-          </div>
-          <div class="preview">
-            <img
-              src="https://tse2-mm.cn.bing.net/th/id/OIP-C._DVTMFURvFKSrQ0c_8KDLwHaEs?w=265&h=180&c=7&r=0&o=7&dpr=2&pid=1.7&rm=3
-              alt="创建泰拉瑞亚联机房间"
-            />
-          </div>
-        </div>
-      </div>
-      <div class="introduce bg">
-        <div class="introduce-box">
-          <div class="preview">
-            <img
-              src="https://tse2-mm.cn.bing.net/th/id/OIP-C._DVTMFURvFKSrQ0c_8KDLwHaEs?w=265&h=180&c=7&r=0&o=7&dpr=2&pid=1.7&rm=3"
-              alt="加入泰拉瑞亚联机"
-            />
-          </div>
-          <div class="info">
-            <h2>我的朋友如何加入？</h2>
-            <div style="font-weight: 400;font-size: medium;">
-              <p>1.获取房主分享的连接地址（IP:端口）</p>
-              <p>2.打开泰拉瑞亚游戏，在主菜单选择"多人游戏"</p>
-              <p>3.选择"通过IP加入"</p>
-              <p>4.输入房主分享的IP地址和端口号即可加入世界</p>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <div class="introduce">
-        <div class="introduce-box game">
-          <div class="row centerline"><h2>✨ 支持游戏</h2></div>
-          <div class="row">
-            <div class="col-sm">
-              <style>
-                .logo {
-                  font-weight: 700 !important;
-                }
-                .navber-item {
-                  font-weight: 800 !important;
-                }
-                .centerline {
-                  width: 100%;
-                  text-align: center;
-                  align-items: center;
-                  justify-content: center;
-                  padding-bottom: 40px;
-                  font-weight: 800 !important;
-                }
-                .centerline h2 {
-                  font-weight: 700 !important;
-                }
-                .game {
-                  display: block !important;
-                }
-                .gameitem {
-                  display: flex;
-                  flex-direction: column;
-                  align-items: center;
-                  justify-content: center;
-                  margin: 10px;
-                }
-                .gameitem img {
-                  width: 100%;
-                  height: 200px;
-                  border-radius: 11px 11px 0 0;
-                }
-                .gameitem a {
-                  margin-left: 10px;
-                  padding-bottom: 10px;
-                  display: block;
-                }
-                .gameitem span {
-                  margin-top: 10px;
-                  font-size: 20px;
-                  line-height: 30px;
-                  display: block;
-                  margin-left: 10px;
-                  font-weight: 600;
-                }
-                .gamecard {
-                  background-color: #c3ddde;
-                  border-radius: 11px;
-                  transition: all 0.3s;
-                  width: 100%;
-                }
-                .gamecard:hover {
-                  transform: scale(1.1);
-                }
-              </style>
-              <div class="gameitem">
-                <div class="gamecard">
-                  <img
-                    src="https://img1.baidu.com/it/u=1407750889,3441968730&fm=253&fmt=auto&app=138&f=JPEG?w=800&h=500"
-                    alt="泰拉瑞亚"
-                  />
-                  <span>泰拉瑞亚</span>
-                  <a href="/terraria.html">查看教程</a>
-                </div>
-              </div>
-            </div>
-            <div class="col-sm">
-              <div class="gameitem">
-                <div class="gamecard">
-                  <img
-                    src="https://p1.itc.cn/images03/20200515/a92c63802e8947c395da956a8b052984.jpeg"
-                    alt="Minecraft"
-                  />
-                  <span>Minecraft</span>
-                  <a
-                    href="https://www.bilibili.com/video/BV1Bv421y7MU/?spm_id_from=333.999.0.0"
-                    target="_blank"
-                    >查看教程</a
-                  >
-                </div>
-              </div>
-            </div>
-            <div class="col-sm">
-              <div class="gameitem">
-                <div class="gamecard">
-                  <img
-                    src="https://img2.baidu.com/it/u=3934443108,1859250567&fm=253&fmt=auto&app=120&f=JPEG?w=800&h=500"
-                    alt="饥荒联机版"
-                  />
-                  <span>饥荒联机版</span>
-                  <a href="/starve.html">查看教程</a>
-                </div>
-              </div>
-            </div>
-          </div>
-          <div class="row centerline" style="margin-top: 20px">
-            <h2>还有其他很多游戏 ~</h2>
-          </div>
-        </div>
-      </div>
-    </div>
-    <footer>
-      <div class="copyright" style="text-align: center">
-        <p>
-          记住我们的官方网站：<a href="https://www.frp.moe" target="_blank"
-            >frp.moe</a
-          >
-          <br />
-          任何使用问题可以加入<a
-            href="https://qm.qq.com/q/2oqKFNmTI8"
-            target="_blank"
-            >官方QQ群</a
-          >：277583386 <br />
-          Copyright&nbsp;©&nbsp;2024&nbsp;<a
-            href="https://www.katomegumi.net/"
-            target="_blank"
-            >Katomegumi</a
-          >,&nbsp;All&nbsp;rights&nbsp;reserved.<br />
-          泰拉瑞亚 ©Re-Logic<br/>
-          <a href="https://www.katomegumi.net" target="_blank">惠惠的实验室</a>|
-        </p>
-      </div>
+    <footer class="docs-footer">
+      <p>Copyright © 2024 <a href="https://www.skykite.net/" target="_blank" rel="noopener">Skykite Team.</a></p>
+      <p>
+        <a href="https://qm.qq.com/q/jhzFDyBPz4" target="_blank" rel="noopener">官方 QQ 群</a> 599075373 ·
+        <a href="https://pd.qq.com/s/gs2gdbhia" target="_blank" rel="noopener">联机 QQ 频道</a> ·
+        <a href="https://afdian.com/a/seeyouagain" target="_blank" rel="noopener">赞助支持我们</a> ·
+        <a href="changelog.html">版本更新日志</a> ·
+        <a href="https://s.threatbook.com/report/file/07afe4373e3fda3ee1dd103e693a9e48eb18f257d96c738b3371d3a39ebb2d2f" target="_blank" rel="noopener">软件安全报告</a> ·
+        <a href="terms.html">隐私协议与使用协议</a> · 合作 QQ 2968608803
+      </p>
+      <p data-site-registration hidden></p>
     </footer>
-    <script src="https://cdn.bootcdn.net/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
-    <script src="https://cdn.bootcdn.net/ajax/libs/twitter-bootstrap/4.3.1/js/bootstrap.min.js"></script>
-    <script type="text/javascript" src="js/main.js"></script>
   </body>
 </html>

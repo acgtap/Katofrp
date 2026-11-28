@@ -1,352 +1,204 @@
 <!DOCTYPE html>
-<html>
+<html lang="zh-CN">
   <head>
     <meta charset="utf-8" />
-    <title>星露谷物语联机 使用KatoFrp客户端 - 快速简单的星露谷游戏联机工具</title>
-    <meta
-      name="keywords"
-      content="星露谷物语联机,Stardew Valley,星露谷联机版,星露谷内网映射,星露谷多人游戏,katofrp,katofrp星露谷联机,frp,内网穿透,端口映射,frp游戏联机,星露谷好友联机"
-    />
-    <meta
-      name="description"
-      content="KatoFrp是一个快速简单的星露谷物语游戏联机工具，提供图形化操作界面，让你和好友轻松开始星露谷联机冒险。"
-    />
-    <meta
-      name="viewport"
-      content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no"
-    />
-    <meta name="theme-color" content="#89c53f" />
-    <link rel="shortcut icon" type="image/x-icon" href="media/lo.png" />
-    <link rel="apple-touch-icon" type="image/x-icon" href="media/lo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>星露谷物语快速联机教程 | Katofrp 帮助文档</title>
+    <meta name="description" content="第一次和好友联机玩《星露谷物语》，推荐从这篇图文教程上手。跟着截图主持农场、准备小屋并开启 IP 连接，用 Katofrp 设置 UDP 24642，再让好友按地址加入。" />
+    <meta name="keywords" content="星露谷物语联机, Stardew Valley 联机, 星露谷合作模式, 星露谷主持农场, 星露谷联机小屋, 星露谷接受 IP 连接, 星露谷加入局域网游戏, UDP 24642, 星露谷异地联机, Katofrp 星露谷, SMAPI 联机" />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <link rel="canonical" href="https://katofrp.yunyuan.cloud/stardewvalley.html" />
 
-    <link
-      href="https://cdn.bootcdn.net/ajax/libs/twitter-bootstrap/4.3.1/css/bootstrap.min.css"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="css/index.css" />
-    <style>
-      .screen img {
-        height: 400px;
-        border-radius: 11px;
-        box-shadow: burlywood;
+    <meta property="og:locale" content="zh_CN" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Katofrp 帮助文档" />
+    <meta property="og:title" content="星露谷物语快速联机教程 | Katofrp 帮助文档" />
+    <meta property="og:description" content="第一次和好友联机玩《星露谷物语》，推荐从这篇图文教程上手。跟着截图主持农场、准备小屋并开启 IP 连接，用 Katofrp 设置 UDP 24642，再让好友按地址加入。" />
+    <meta property="og:url" content="https://katofrp.yunyuan.cloud/stardewvalley.html" />
+    <meta property="og:image" content="https://katofrp.yunyuan.cloud/media/docs-share.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Katofrp 帮助文档和粉色 Logo" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="星露谷物语快速联机教程 | Katofrp 帮助文档" />
+    <meta name="twitter:description" content="第一次和好友联机玩《星露谷物语》，推荐从这篇图文教程上手。跟着截图主持农场、准备小屋并开启 IP 连接，用 Katofrp 设置 UDP 24642，再让好友按地址加入。" />
+    <meta name="twitter:image" content="https://katofrp.yunyuan.cloud/media/docs-share.jpg" />
+    <meta name="twitter:image:alt" content="Katofrp 帮助文档和粉色 Logo" />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "@id": "https://katofrp.yunyuan.cloud/stardewvalley.html",
+        "url": "https://katofrp.yunyuan.cloud/stardewvalley.html",
+        "name": "星露谷物语快速联机教程 | Katofrp 帮助文档",
+        "description": "第一次和好友联机玩《星露谷物语》，推荐从这篇图文教程上手。跟着截图主持农场、准备小屋并开启 IP 连接，用 Katofrp 设置 UDP 24642，再让好友按地址加入。",
+        "inLanguage": "zh-CN",
+        "breadcrumb": {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "首页",
+              "item": "https://katofrp.yunyuan.cloud/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "帮助文档",
+              "item": "https://katofrp.yunyuan.cloud/question.html"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "星露谷物语联机教程",
+              "item": "https://katofrp.yunyuan.cloud/stardewvalley.html"
+            }
+          ]
+        },
+        "mainEntity": {
+          "@type": "TechArticle",
+          "headline": "星露谷物语快速联机教程",
+          "image": "https://katofrp.yunyuan.cloud/media/docs-share.jpg",
+          "inLanguage": "zh-CN",
+          "mainEntityOfPage": {
+            "@id": "https://katofrp.yunyuan.cloud/stardewvalley.html"
+          }
+        }
       }
-      #wallpaper {
-        background: linear-gradient(135deg, #89c53f 0%, #f4e4bc 100%) !important;
-      }
-    </style>
+    </script>
+    <link rel="icon" href="media/lo.png" />
+    <link rel="stylesheet" href="css/docs.css" />
+    <script src="js/docs.js" defer></script>
+    <script src="js/site-footer.js" defer></script>
   </head>
   <body>
-    <div id="wallpaper" style="background: #89c53f"></div>
-    <div class="top">
-      <div class="top">
-        <div class="container">
-          <nav class="navbar navbar-expand-lg navbar-light">
-            <a class="navbar-brand" href="/"><div class="logo">Katofrp</div></a>
-            <button
-              class="navbar-toggler"
-              type="button"
-              data-toggle="collapse"
-              data-target="#navbarNavDropdown"
-              aria-controls="navbarNavDropdown"
-              aria-expanded="false"
-              aria-label="Toggle navigation"
-            >
-              <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse" id="navbarNavDropdown">
-              <ul class="navbar-nav ml-auto">
-                <li class="navber-item active" data-path="/stardewvalley.html">
-                  <a href="/stardewvalley.html">Katofrp星露谷联机</a>
-                </li>
-                <li class="navber-item" data-path="/frp/manual/">
-                  <a
-                    href="/question.html"
-                    >联机常见问题解答</a
-                  >
-                </li>
-                <li class="navber-item" data-path="/frp/manual/">
-                  <a href="https://cloud.tanggaoyun.cn/aff/YNYAOMNZ"
-                    >游戏面板云服</a
-                  >
-                </li>
-                <li class="navber-item" data-path="/frp/">
-                  <a href="/">Katofrp首页</a>
-                </li>
-                <li class="navber-item" data-path="/frp/history/">
-                  <a href="https://qm.qq.com/q/2oqKFNmTI8">联机问题官群</a>
-                </li>
-                
-              </ul>
-            </div>
-          </nav>
-        </div>
-        <script>
-          $(function () {
-            $('nav\x20li')['each'](function (_0x3f46fc, _0x4bd663) {
-              if (
-                $(_0x4bd663)['data']('path') === window['location']['pathname']
-              ) {
-                $(_0x4bd663)['addClass']('active')
-              } else {
-                $(_0x4bd663)['removeClass']('active')
-              }
-            })
-          })
-        </script>
+    <a class="docs-skip" href="#main-content">跳到正文</a>
+    <header class="docs-header">
+      <div class="docs-header-row">
+        <a class="docs-brand" href="question.html">
+          <img src="media/site-logo.webp" alt="" width="30" height="30" />
+          Katofrp 帮助文档
+        </a>
+        <a class="docs-download" href="index.html#download">下载客户端</a>
       </div>
+      <div class="docs-toolbar">
+        <button type="button" aria-controls="docs-sidebar" aria-expanded="false" hidden>
+          <span class="docs-menu-icon" aria-hidden="true"></span>菜单
+        </button>
+        <button type="button" aria-controls="docs-outline" aria-expanded="false" hidden>
+          <span class="docs-outline-icon" aria-hidden="true"></span>本页目录
+        </button>
+      </div>
+    </header>
+
+    <div class="docs-layout">
+      <nav class="docs-sidebar" id="docs-sidebar" aria-label="文档导航"></nav>
+      <main class="docs-main" id="main-content" tabindex="-1">
+        <article class="docs-prose">
+          <h1>星露谷物语联机教程</h1>
+          <p>由房主在电脑上主持农场，在同一台电脑运行 Katofrp。好友通过游戏的「加入局域网游戏」输入房主提供的公网地址。</p>
+          <dl class="docs-facts">
+            <div><dt>连接类型</dt><dd>UDP</dd></div>
+            <div><dt>默认本地端口</dt><dd><code>24642</code></dd></div>
+          </dl>
+
+          <h2 id="host">房主主持农场</h2>
+          <p>在游戏主菜单点「合作」→「主持」，选择已有存档或新建农场。每位加入的好友都需要一座小屋。已有存档可以找罗宾补建，保存后从「合作」重新进入。</p>
+          <figure>
+            <a class="docs-screenshot" href="media/guides/stardew-valley/host-farm.webp" target="_blank" rel="noopener" aria-label="查看大图 星露谷物语合作菜单中的主持标签及可选农场">
+              <img src="media/guides/stardew-valley/host-farm.webp" alt="星露谷物语合作菜单中的主持标签及可选农场" width="750" height="439" loading="lazy" decoding="async" />
+            </a>
+            <figcaption>切到「主持」，选择要开放的农场。</figcaption>
+          </figure>
+          <p>进入农场后，按 <kbd>E</kbd> 打开游戏菜单，在设置页的「多玩家」区域勾选「接受 IP 连接」。新玩家需要创建角色时，也要启用新角色创建。</p>
+          <figure>
+            <a class="docs-screenshot" href="media/guides/stardew-valley/allow-ip-connections.webp" target="_blank" rel="noopener" aria-label="查看大图 多玩家设置中的接受 IP 连接和启用新角色创建选项">
+              <img src="media/guides/stardew-valley/allow-ip-connections.webp" alt="多玩家设置中的接受 IP 连接和启用新角色创建选项" width="750" height="439" loading="lazy" decoding="async" />
+            </a>
+            <figcaption>在农场的多人设置里允许好友按 IP 加入。</figcaption>
+          </figure>
+
+          <h2 id="katofrp">配置 Katofrp</h2>
+          <p>房主登录 Katofrp，选择支持 UDP 的节点，在「游戏端口号」填 <code>24642</code>。下方截图取自早期版本，菜单位置以当前客户端为准。</p>
+          <figure>
+            <a class="docs-screenshot" href="media/guides/stardew-valley/game-port.webp" target="_blank" rel="noopener" aria-label="查看大图 Katofrp 的节点与游戏端口号输入框">
+              <img src="media/guides/stardew-valley/game-port.webp" alt="Katofrp 的节点与游戏端口号输入框" width="696" height="410" loading="lazy" decoding="async" />
+            </a>
+            <figcaption>星露谷物语的默认本地端口是 24642。</figcaption>
+          </figure>
+          <p>点击「设置」，把「通道一连接类型」设为 <strong>UDP</strong>，然后返回主界面。</p>
+          <div class="docs-screenshot-pair">
+            <figure>
+              <a class="docs-screenshot" href="media/guides/stardew-valley/open-settings.webp" target="_blank" rel="noopener" aria-label="查看大图 Katofrp 首页的设置按钮">
+                <img src="media/guides/stardew-valley/open-settings.webp" alt="Katofrp 首页的设置按钮" width="722" height="325" loading="lazy" decoding="async" />
+              </a>
+              <figcaption>打开「设置」。</figcaption>
+            </figure>
+            <figure>
+              <a class="docs-screenshot" href="media/guides/stardew-valley/select-udp.webp" target="_blank" rel="noopener" aria-label="查看大图 Katofrp 的连接类型下拉框选中 UDP">
+                <img src="media/guides/stardew-valley/select-udp.webp" alt="Katofrp 的连接类型下拉框选中 UDP" width="625" height="284" loading="lazy" decoding="async" />
+              </a>
+              <figcaption>选择 UDP。</figcaption>
+            </figure>
+          </div>
+          <p>点「启动连接」。连接成功后，从「连接信息」取「原始地址」发给好友。旧版可用「复制连接地址」，请确认复制的地址包含远程端口。</p>
+          <figure>
+            <a class="docs-screenshot docs-screenshot-portrait" href="media/guides/stardew-valley/connection-success.webp" target="_blank" rel="noopener" aria-label="查看大图 Katofrp 显示 UDP 连接成功，并给出示例连接地址">
+              <img src="media/guides/stardew-valley/connection-success.webp" alt="Katofrp 显示 UDP 连接成功，并给出示例连接地址" width="674" height="774" loading="lazy" decoding="async" />
+            </a>
+            <figcaption>把本次连接的实际地址发给好友。图中的地址仅供演示。</figcaption>
+          </figure>
+
+          <h2 id="join">好友加入农场</h2>
+          <p>在游戏主菜单选择「合作」→「加入」→「加入局域网游戏」。</p>
+          <figure>
+            <a class="docs-screenshot" href="media/guides/stardew-valley/join-lan-game.webp" target="_blank" rel="noopener" aria-label="查看大图 星露谷物语合作菜单中的加入局域网游戏按钮">
+              <img src="media/guides/stardew-valley/join-lan-game.webp" alt="星露谷物语合作菜单中的加入局域网游戏按钮" width="750" height="440" loading="lazy" decoding="async" />
+            </a>
+            <figcaption>在「加入」标签里选择「加入局域网游戏」。</figcaption>
+          </figure>
+          <p>填入房主发来的完整地址和远程端口，格式如 <code>play.example.net:40210</code>。连接成功后，选择已有角色或创建新农夫。</p>
+          <div class="docs-screenshot-pair">
+            <figure>
+              <a class="docs-screenshot" href="media/guides/stardew-valley/select-farmhand.webp" target="_blank" rel="noopener" aria-label="查看大图 连接农场后列表中显示可选的新农夫">
+                <img src="media/guides/stardew-valley/select-farmhand.webp" alt="连接农场后列表中显示可选的新农夫" width="750" height="437" loading="lazy" decoding="async" />
+              </a>
+              <figcaption>选择角色进入农场。</figcaption>
+            </figure>
+            <figure>
+              <a class="docs-screenshot" href="media/guides/stardew-valley/multiplayer-farm.webp" target="_blank" rel="noopener" aria-label="查看大图 两名星露谷物语玩家在同一农场内">
+                <img src="media/guides/stardew-valley/multiplayer-farm.webp" alt="两名星露谷物语玩家在同一农场内" width="750" height="439" loading="lazy" decoding="async" />
+              </a>
+              <figcaption>成功加入后，两位玩家会出现在同一农场。</figcaption>
+            </figure>
+          </div>
+          <p>所有玩家先核对游戏版本，使用 SMAPI 时也检查影响联机的模组。手机端请按游戏说明启用移动版联机，并确认与房主版本兼容。房主退出存档或结束连接后，好友会断开。</p>
+
+          <h2 id="references">参考资料</h2>
+          <ul>
+            <li><a href="https://blog.csdn.net/2301_77977115/article/details/136234132" target="_blank" rel="noopener">惠惠芊的星露谷物语图文教程与截图来源</a></li>
+            <li><a href="https://doc.natfrp.com/game/stardew-valley.html" target="_blank" rel="noopener">星露谷物语开房、建小屋与移动版联机说明</a></li>
+          </ul>
+        </article>
+      </main>
+      <nav class="docs-outline" id="docs-outline" aria-label="本页目录" hidden></nav>
     </div>
-    <div class="middle">
-      <div class="banner">
-        <div class="banner-box">
-          <div class="left">
-            <div class="banner-slogan">
-              <h1>Katofrp</h1>
-              <h2>星露谷物语（Stardew Valley）轻松游戏联机工具</h2>
-            </div>
-            <div class="banner-feature">
-              <span><img src="media/yes.svg" />轻巧免费无广告</span>
-              <span><img src="media/yes.svg" />图形化操作界面</span>
-              <span><img src="media/yes.svg" />最快最低延迟</span>
-            </div>
-            <a
-              class="btn"
-              href="https://wwfj.lanzoul.com/b0sx3i3gh"
-              target="_blank"
-              >立即下载</a
-            >
-             <div class="banner-edit">
-              <p>
-                <strong style="user-select: text;"><h6>下载链接密码：etq9</h6></strong><br/>
-                <!-- <strong style="user-select: text;"><h6><a href="https://wwk.lanzoul.com/b023tt2de">备用蓝奏下载（密码：etq9）</a></h6></strong><br/> -->
-                版本：1.3.6<span>|</span>日期：2025年9月16日<span>|</span>大小：5.41MB<br />支持平台：Win10/11 x64
-              </p>
-            </div>
-            
-          </div>
-          <div class="right" style="">
-            <img
-              class="banner-thumbnail"
-              src="https://stardewvalleywiki.com/mediawiki/images/a/a4/Banner_Right_Winter.png"
-              alt="星露谷物语联机"
-            />
-          </div>
-        </div>
-      </div>
 
-      <div class="introduce bg">
-        <div class="introduce-box">
-          <div class="preview">
-            <img
-              src="https://img2.baidu.com/it/u=3354113838,4048600400&fm=253&fmt=auto&app=138&f=JPEG?w=713&h=401"
-              alt="星露谷物语联机功能"
-            />
-          </div>
-          <div class="info">
-            <h2>通过 Katofrp 服务可以做什么？</h2>
-            <p>
-              🌾 与你的好友简单快速开始星露谷物语联机！！ <br /><br />
-              🤩 Katofrp
-              可以帮助您轻松地实现内网穿透，从而<strong>远距离与好友一起经营农场</strong>。
-              <br /><br />
-              🚀 只需房主点击 <strong>一键联机</strong><br /><br />
-              😍
-              基于Frp实现,它体积轻量但功能强大，支持<strong>TCP、UDP</strong>等众多协议<br /><br />
-            </p>
-          </div>
-        </div>
-      </div>
-
-      <div class="introduce bg">
-        <div class="introduce-box">
-          <div class="info">
-            <h2>我如何创建联机房间？</h2>
-            <p>
-              1.打开星露谷物语（Stardew Valley）游戏，创建或加载一个农场存档。
-            </p>
-            <p>
-              2.进入游戏后，打开菜单选择"合作模式"或在创建存档时选择多人模式。
-            </p>
-            <p>
-              3.查看游戏的服务器端口号，星露谷默认端口为 <strong>24642</strong>。
-            </p>
-            <p>
-              4.打开KatoFrp客户端，输入端口号 24642，点击"连接服务器"按钮。
-            </p>
-            <p>
-              5.将生成的连接地址分享给好友即可。
-            </p>
-          </div>
-          <div class="preview">
-            <img
-              src="https://stardewvalleywiki.com/mediawiki/images/4/44/Banner_Left_Winter.png"
-              alt="创建星露谷联机房间"
-            />
-          </div>
-        </div>
-      </div>
-      <div class="introduce bg">
-        <div class="introduce-box">
-          <div class="preview">
-            <img
-              src="https://tc.vlogidc.cn/img/2024/09/22/66f03995e8a0b.png"
-              alt="加入星露谷联机"
-            />
-          </div>
-          <div class="info">
-            <h2>我的朋友如何加入？</h2>
-            <div style="font-weight: 400;font-size: medium;">
-              <p>1.获取房主分享的连接地址（IP:端口）</p>
-              <p>2.打开星露谷物语游戏，在主菜单选择"合作模式"</p>
-              <p>3.点击"加入局域网游戏"</p>
-              <p>4.输入房主分享的连接地址即可加入农场</p>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <div class="introduce">
-        <div class="introduce-box game">
-          <div class="row centerline"><h2>✨ 支持游戏</h2></div>
-          <div class="row">
-            <div class="col-sm">
-              <style>
-                .logo {
-                  font-weight: 700 !important;
-                }
-                .navber-item {
-                  font-weight: 800 !important;
-                }
-                .centerline {
-                  width: 100%;
-                  text-align: center;
-                  align-items: center;
-                  justify-content: center;
-                  padding-bottom: 40px;
-                  font-weight: 800 !important;
-                }
-                .centerline h2 {
-                  font-weight: 700 !important;
-                }
-                .game {
-                  display: block !important;
-                }
-                .gameitem {
-                  display: flex;
-                  flex-direction: column;
-                  align-items: center;
-                  justify-content: center;
-                  margin: 10px;
-                }
-                .gameitem img {
-                  width: 100%;
-                  height: 200px;
-                  border-radius: 11px 11px 0 0;
-                }
-                .gameitem a {
-                  margin-left: 10px;
-                  padding-bottom: 10px;
-                  display: block;
-                }
-                .gameitem span {
-                  margin-top: 10px;
-                  font-size: 20px;
-                  line-height: 30px;
-                  display: block;
-                  margin-left: 10px;
-                  font-weight: 600;
-                }
-                .gamecard {
-                  background-color: #c3ddde;
-                  border-radius: 11px;
-                  transition: all 0.3s;
-                  width: 100%;
-                }
-                .gamecard:hover {
-                  transform: scale(1.1);
-                }
-              </style>
-              <div class="gameitem">
-                <div class="gamecard">
-                  <img
-                    src="https://img2.baidu.com/it/u=3354113838,4048600400&fm=253&fmt=auto&app=138&f=JPEG?w=713&h=401"
-                    alt="星露谷物语"
-                  />
-                  <span>星露谷物语</span>
-                  <a
-                    href="/stardewvalley.html"
-                    >查看教程</a
-                  >
-                </div>
-              </div>
-            </div>
-            <div class="col-sm">
-              <div class="gameitem">
-                <div class="gamecard">
-                  <img
-                    src="https://p1.itc.cn/images03/20200515/a92c63802e8947c395da956a8b052984.jpeg"
-                    alt="Minecraft"
-                  />
-                  <span>Minecraft</span>
-                  <a
-                    href="https://www.bilibili.com/video/BV1Bv421y7MU/?spm_id_from=333.999.0.0"
-                    target="_blank"
-                    >查看教程</a
-                  >
-                </div>
-              </div>
-            </div>
-            <div class="col-sm">
-              <div class="gameitem">
-                <div class="gamecard">
-                  <img
-                    src="https://img2.baidu.com/it/u=3934443108,1859250567&fm=253&fmt=auto&app=120&f=JPEG?w=800&h=500"
-                    alt="饥荒联机版"
-                  />
-                  <span>饥荒联机版</span>
-                  <a href="/starve.html"
-                    >查看教程</a
-                  >
-                </div>
-              </div>
-            </div>
-          </div>
-          <div class="row centerline" style="margin-top: 20px">
-            <h2>还有其他很多游戏 ~</h2>
-          </div>
-        </div>
-      </div>
-    </div>
-    <footer>
-      <div class="copyright" style="text-align: center">
-        <!-- <img
-          src="https://counter.katomegumi.net/get/@katofrpsdv"
-          style="text-align: center; margin-top: 15px"
-          alt="katolan"
-          id="footer-logo"
-        /> -->
-        <p>
-          记住我们的官方网站：<a href="https://www.frp.moe" target="_blank"
-            >frp.moe</a
-          >
-          <br />
-          任何使用问题可以加入<a
-            href="https://qm.qq.com/q/2oqKFNmTI8"
-            target="_blank"
-            >官方QQ群</a
-          >：277583386 <br />
-          Copyright&nbsp;©&nbsp;2024&nbsp;<a
-            href="https://www.katomegumi.net/"
-            target="_blank"
-            >Katomegumi</a
-          >,&nbsp;All&nbsp;rights&nbsp;reserved.<br />
-          星露谷物语 ©ConcernedApe<br/>
-          
-          <a href="https://www.katomegumi.net" target="_blank">惠惠的实验室</a>|
-        </p>
-      </div>
+    <footer class="docs-footer">
+      <p>Copyright © 2024 <a href="https://www.skykite.net/" target="_blank" rel="noopener">Skykite Team.</a></p>
+      <p>
+        <a href="https://qm.qq.com/q/jhzFDyBPz4" target="_blank" rel="noopener">官方 QQ 群</a> 599075373 ·
+        <a href="https://pd.qq.com/s/gs2gdbhia" target="_blank" rel="noopener">联机 QQ 频道</a> ·
+        <a href="https://afdian.com/a/seeyouagain" target="_blank" rel="noopener">赞助支持我们</a> ·
+        <a href="changelog.html">版本更新日志</a> ·
+        <a href="https://s.threatbook.com/report/file/07afe4373e3fda3ee1dd103e693a9e48eb18f257d96c738b3371d3a39ebb2d2f" target="_blank" rel="noopener">软件安全报告</a> ·
+        <a href="terms.html">隐私协议与使用协议</a> · 合作 QQ 2968608803
+      </p>
+      <p data-site-registration hidden></p>
     </footer>
-    <script src="https://cdn.bootcdn.net/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
-    <script src="https://cdn.bootcdn.net/ajax/libs/twitter-bootstrap/4.3.1/js/bootstrap.min.js"></script>
-    <script type="text/javascript" src="js/main.js"></script>
   </body>
 </html>

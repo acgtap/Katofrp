@@ -1,259 +1,127 @@
 <!DOCTYPE html>
-<html>
+<html lang="zh-CN">
   <head>
     <meta charset="utf-8" />
-    <title>文章列表 - KatoFrp客户端</title>
-    <meta name="keywords" content="我的世界联机,katofrp,katolan,我的世界局域网联机,frp,内网穿透,端口映射,反向代理应用,frp游戏联机" />
-    <meta name="description" content="KatoFrp是一个快速简单的Frp游戏联机客户端，提供图形化操作界面的Frp连接客户端。" />
-    <meta
-      name="viewport"
-      content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no"
-    />
-    <meta name="theme-color" content="#ffffff" />
-    <link
-      rel="shortcut icon"
-      type="image/x-icon"
-      href="media/lo.png"
-    />
-    <link
-      rel="apple-touch-icon"
-      type="image/x-icon"
-      href="media/lo.png"
-    />
-  
-    <link href="https://cdn.bootcdn.net/ajax/libs/twitter-bootstrap/4.3.1/css/bootstrap.min.css" rel="stylesheet">
-    <link rel="stylesheet" href="css/index.css" />
-    <style>
-      .article-list {
-        padding: 50px 0;
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>游戏联机教程文章与自建 FRP 指南 | Katofrp 帮助文档</title>
+    <meta name="description" content="集中查看 Katofrp 推荐的游戏联机文章，快速找到《我的世界》开房、《星露谷物语》多人农场和自建 FRP 节点教程。按自己的玩法挑一篇，查看开房设置和好友加入步骤。" />
+    <meta name="keywords" content="Katofrp 联机教程推荐, 游戏联机图文教程, 我的世界快速联机文章, 星露谷物语详细联机, 星露谷农场开房, FRP 自建节点教程, 自建服务器联机, Minecraft FRP 教程, 游戏端口转发教程, CSDN Katofrp 联机, 掘金 FRP 教程" />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <link rel="canonical" href="https://katofrp.yunyuan.cloud/articles.html" />
+
+    <meta property="og:locale" content="zh_CN" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Katofrp 帮助文档" />
+    <meta property="og:title" content="游戏联机教程文章与自建 FRP 指南 | Katofrp 帮助文档" />
+    <meta property="og:description" content="集中查看 Katofrp 推荐的游戏联机文章，快速找到《我的世界》开房、《星露谷物语》多人农场和自建 FRP 节点教程。按自己的玩法挑一篇，查看开房设置和好友加入步骤。" />
+    <meta property="og:url" content="https://katofrp.yunyuan.cloud/articles.html" />
+    <meta property="og:image" content="https://katofrp.yunyuan.cloud/media/docs-share.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Katofrp 帮助文档和粉色 Logo" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="游戏联机教程文章与自建 FRP 指南 | Katofrp 帮助文档" />
+    <meta name="twitter:description" content="集中查看 Katofrp 推荐的游戏联机文章，快速找到《我的世界》开房、《星露谷物语》多人农场和自建 FRP 节点教程。按自己的玩法挑一篇，查看开房设置和好友加入步骤。" />
+    <meta name="twitter:image" content="https://katofrp.yunyuan.cloud/media/docs-share.jpg" />
+    <meta name="twitter:image:alt" content="Katofrp 帮助文档和粉色 Logo" />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "CollectionPage",
+        "@id": "https://katofrp.yunyuan.cloud/articles.html",
+        "url": "https://katofrp.yunyuan.cloud/articles.html",
+        "name": "游戏联机教程文章与自建 FRP 指南 | Katofrp 帮助文档",
+        "description": "集中查看 Katofrp 推荐的游戏联机文章，快速找到《我的世界》开房、《星露谷物语》多人农场和自建 FRP 节点教程。按自己的玩法挑一篇，查看开房设置和好友加入步骤。",
+        "inLanguage": "zh-CN",
+        "breadcrumb": {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "首页",
+              "item": "https://katofrp.yunyuan.cloud/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "帮助文档",
+              "item": "https://katofrp.yunyuan.cloud/question.html"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "游戏联机教程文章",
+              "item": "https://katofrp.yunyuan.cloud/articles.html"
+            }
+          ]
+        }
       }
-      
-      .article-container {
-        width: 100%;
-        max-width: 1200px;
-        margin: 0 auto;
-        padding: 20px;
-      }
-      
-      .article-title {
-        font-weight: 700;
-        text-align: center;
-        margin-bottom: 40px;
-      }
-      
-      .article-card {
-        background-color: rgba(255, 255, 255, 0.8);
-        border-radius: 10px;
-        padding: 20px;
-        margin-bottom: 30px;
-        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
-        transition: all 0.3s ease;
-      }
-      
-      .article-card:hover {
-        transform: translateY(-5px);
-        box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
-      }
-      
-      .article-header h3 {
-        font-weight: 600;
-        margin-bottom: 10px;
-      }
-      
-      .article-meta {
-        color: #666;
-        font-size: 14px;
-        margin-bottom: 15px;
-      }
-      
-      .article-summary {
-        margin-bottom: 20px;
-        line-height: 1.6;
-      }
-      
-      .article-links a {
-        display: inline-block;
-        margin-right: 15px;
-        padding: 8px 15px;
-        background-color: #c3ddde;
-        color: #333;
-        border-radius: 5px;
-        text-decoration: none;
-        font-weight: 600;
-        transition: all 0.2s;
-      }
-      
-      .article-links a:hover {
-        background-color: #97c6c8;
-      }
-    </style>
+    </script>
+    <link rel="icon" href="media/lo.png" />
+    <link rel="stylesheet" href="css/docs.css" />
+    <script src="js/docs.js" defer></script>
+    <script src="js/site-footer.js" defer></script>
   </head>
   <body>
-    <div id="wallpaper"></div>
-    <div class="top">
-      <div class="top">
-        <div class="container">
-          <nav class="navbar navbar-expand-lg navbar-light">
-            <a class="navbar-brand" href="/"
-              ><div class="logo">Katofrp</div></a
-            >
-            <button
-              class="navbar-toggler"
-              type="button"
-              data-toggle="collapse"
-              data-target="#navbarNavDropdown"
-              aria-controls="navbarNavDropdown"
-              aria-expanded="false"
-              aria-label="Toggle navigation"
-            >
-              <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse" id="navbarNavDropdown">
-              <ul class="navbar-nav ml-auto">
-                <li class="navber-item" data-path="/frp/">
-                  <a href="/">首页</a>
-                </li>
-                <li class="navber-item active" data-path="/frp/articles/">
-                  <a href="articles.html">文章教程</a>
-                </li>
-                <li class="navber-item" data-path="/frp/manual/">
-                  <a href="/question.html">常见问题解答</a>
-                </li>
-                <li class="navber-item" data-path="/frp/manual/">
-                  <a href="https://cloud.tanggaoyun.cn/aff/YNYAOMNZ">MC面板云服</a>
-                </li>
-                
-                <li class="navber-item" data-path="/frp/history/">
-                  <a href="https://qm.qq.com/q/AGIm3K3ziK">官群</a>
-                </li>
-                <li class="navber-item">
-                  <a href="https://afdian.com/a/seeyouagain" target="_blank">爱发电</a>
-                </li>
-              </ul>
-            </div>
-          </nav>
-        </div>
-        <script>
-          $(function () {
-            $('nav\x20li')['each'](function (_0x3f46fc, _0x4bd663) {
-              if (
-                $(_0x4bd663)['data']('path') === window['location']['pathname']
-              ) {
-                $(_0x4bd663)['addClass']('active')
-              } else {
-                $(_0x4bd663)['removeClass']('active')
-              }
-            })
-          })
-        </script>
+    <a class="docs-skip" href="#main-content">跳到正文</a>
+    <header class="docs-header">
+      <div class="docs-header-row">
+        <a class="docs-brand" href="question.html">
+          <img src="media/site-logo.webp" alt="" width="30" height="30" />
+          Katofrp 帮助文档
+        </a>
+        <a class="docs-download" href="index.html#download">下载客户端</a>
       </div>
+      <div class="docs-toolbar">
+        <button type="button" aria-controls="docs-sidebar" aria-expanded="false" hidden>
+          <span class="docs-menu-icon" aria-hidden="true"></span>菜单
+        </button>
+        <button type="button" aria-controls="docs-outline" aria-expanded="false" hidden>
+          <span class="docs-outline-icon" aria-hidden="true"></span>本页目录
+        </button>
+      </div>
+    </header>
+
+    <div class="docs-layout">
+      <nav class="docs-sidebar" id="docs-sidebar" aria-label="文档导航"></nav>
+      <main class="docs-main" id="main-content" tabindex="-1">
+        <article class="docs-prose">
+          <h1>游戏联机教程文章</h1>
+
+          <h2 id="stardew-valley">【星露谷物语】联机教程（超细节）</h2>
+          <p class="docs-date"><time datetime="2024-02-19">2024 年 2 月 19 日</time></p>
+          <p>从下载安装 Katofrp 客户端，到设置端口和邀请好友加入农场。</p>
+          <p><a href="https://blog.csdn.net/2301_77977115/article/details/136234132" target="_blank" rel="noopener">在 CSDN 阅读原文</a></p>
+
+          <h2 id="self-hosted">Katofrp 自建服务器免费联机我的世界教程</h2>
+          <p class="docs-date"><time datetime="2025-02-10">2025 年 2 月 10 日</time></p>
+          <p>介绍 Katofrp 的自建服务器使用，文中的云服务活动和有效期以服务商页面为准。</p>
+          <p><a href="https://juejin.cn/post/7475999357444587530" target="_blank" rel="noopener">掘金版本</a> · <a href="https://blog.csdn.net/2301_77977115/article/details/145752062?spm=1001.2014.3001.5502" target="_blank" rel="noopener">CSDN 版本</a></p>
+
+          <h2 id="minecraft">Minecraft 联机教程 10s 快速搞定 Katofrp</h2>
+          <p class="docs-date"><time datetime="2024-02-10">2024 年 2 月 10 日</time></p>
+          <p>这篇教程详细介绍如何使用 Katofrp 实现我的世界联机。</p>
+          <p><a href="https://blog.csdn.net/2301_77977115/article/details/136124539?spm=1001.2014.3001.5502" target="_blank" rel="noopener">在 CSDN 阅读原文</a></p>
+        </article>
+      </main>
+      <nav class="docs-outline" id="docs-outline" aria-label="本页目录" hidden></nav>
     </div>
 
-    <div class="article-list" style="margin-top: 50px;">
-      <div class="article-container">
-        <h2 class="article-title">教程与文章</h2>
-        
-        <!-- 第一篇文章 -->
-        <div class="article-card">
-          <div class="article-header">
-            <h3>【星露谷物语】联机教程（超细节）</h3>
-          </div>
-          <div class="article-meta">
-            <span>发布时间: 2024-02-19</span>
-          </div>
-          <div class="article-summary">
-            <p>本文详细介绍了如何使用KatoFrp工具实现《星露谷物语》多人联机。教程包括从下载安装KatoFrp客户端，到设置正确的端口，再到邀请好友加入游戏的全流程步骤。内容非常详尽，适合新手操作，能帮助玩家轻松实现与远方的好友一起探索星露谷的乐趣。</p>
-          </div>
-          <div class="article-links">
-            <a href="https://blog.csdn.net/2301_77977115/article/details/136234132" target="_blank">阅读全文</a>
-          </div>
-        </div>
-        
-        <!-- 第二篇文章 -->
-        <div class="article-card">
-          <div class="article-header">
-            <h3>Katofrp自建服务器免费联机我的世界教程</h3>
-          </div>
-          <div class="article-meta">
-            <span>发布时间: 2025-02-10</span>
-          </div>
-          <div class="article-summary">
-            <p>这篇文章全面介绍了KatoFrp的自建服务器使用，使用阿里云300元代金券可以免费搭建服务器。</p>
-          </div>
-          <div class="article-links">
-            <a href="https://juejin.cn/post/7475999357444587530" target="_blank">掘金版本</a>
-            <a href="https://blog.csdn.net/2301_77977115/article/details/145752062?spm=1001.2014.3001.5502" target="_blank">CSDN版本</a>
-          </div>
-        </div>
-        <!-- 第三篇文章 -->
-        <div class="article-card">
-          <div class="article-header">
-            <h3>Minecraft 联机教程 10s快速搞定 Katofrp</h3>
-          </div>
-          <div class="article-meta">
-            <span>发布时间: 2024-02-10</span>
-          </div>
-          <div class="article-summary">
-            <p>本教程详细介绍了如何使用KatoFrp实现我的世界联机。</p>
-          </div>
-          <div class="article-links">
-            <a href="https://blog.csdn.net/2301_77977115/article/details/136124539?spm=1001.2014.3001.5502" target="_blank">阅读全文</a>
-          </div>
-        </div>
-
-        <!-- 第四篇文章 -->
-        <div class="article-card">
-          <div class="article-header">
-            <h3>为什么选择 Katofrp 进行联机？</h3>
-          </div>
-          <div class="article-meta">
-            <span>发布时间: 2025-05-13</span>
-          </div>
-          <div class="article-summary">
-            <p>官方联机走海外延迟高、P2P丢包严重？本文详细分析了为什么 Katofrp 是更好的联机选择，以及联机掉虚空等常见问题的解决方案。</p>
-          </div>
-          <div class="article-links">
-            <a href="/why-katofrp.html">阅读全文</a>
-          </div>
-        </div>
-
-        <!-- 第五篇文章 -->
-        <div class="article-card">
-          <div class="article-header">
-            <h3>如何关闭 Win10/Win11 智能应用控制和防火墙</h3>
-          </div>
-          <div class="article-meta">
-            <span>发布时间: 2025-05-13</span>
-          </div>
-          <div class="article-summary">
-            <p>安装 KatoFrp 被系统拦截？本文详细介绍如何关闭 Windows 10/11 的智能应用控制（Smart App Control）和 Windows Defender 防火墙，解决软件安装被阻止的问题，并说明安装完成后如何重新开启保护。</p>
-          </div>
-          <div class="article-links">
-            <a href="/disable-firewall.html">阅读全文</a>
-          </div>
-        </div>
-         
-      </div>
-    </div>
-
-    <footer>
-      <div class="copyright" style="text-align: center;">
-        <p>
-          记住我们的官方网站：<a href="https://www.frp.moe" target="_blank">frp.moe</a> <br/>
-            任何使用问题可以加入<a href="https://qm.qq.com/q/jhzFDyBPz4" target="_blank">官方QQ群</a>：599075373 <br />
-          Copyright&nbsp;©&nbsp;2024&nbsp;<a
-            href="https://www.katomegumi.net/"
-            target="_blank"
-            >Katomegumi</a
-          >,&nbsp;All&nbsp;rights&nbsp;reserved.<br />
-            <a href="https://afdian.com/a/seeyouagain" target="_blank">赞助我们</a>|
-            <a href="https://www.katomegumi.net" target="_blank">惠惠的实验室</a>|
-          <a href="https://s.threatbook.com/report/file/07afe4373e3fda3ee1dd103e693a9e48eb18f257d96c738b3371d3a39ebb2d2f" target="_blank">微步软件安全报告</a>
-        </p>
-      </div>
+    <footer class="docs-footer">
+      <p>Copyright © 2024 <a href="https://www.skykite.net/" target="_blank" rel="noopener">Skykite Team.</a></p>
+      <p>
+        <a href="https://qm.qq.com/q/jhzFDyBPz4" target="_blank" rel="noopener">官方 QQ 群</a> 599075373 ·
+        <a href="https://pd.qq.com/s/gs2gdbhia" target="_blank" rel="noopener">联机 QQ 频道</a> ·
+        <a href="https://afdian.com/a/seeyouagain" target="_blank" rel="noopener">赞助支持我们</a> ·
+        <a href="changelog.html">版本更新日志</a> ·
+        <a href="https://s.threatbook.com/report/file/07afe4373e3fda3ee1dd103e693a9e48eb18f257d96c738b3371d3a39ebb2d2f" target="_blank" rel="noopener">软件安全报告</a> ·
+        <a href="terms.html">隐私协议与使用协议</a> · 合作 QQ 2968608803
+      </p>
+      <p data-site-registration hidden></p>
     </footer>
-    <script src="https://cdn.bootcdn.net/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
-    <script src="https://cdn.bootcdn.net/ajax/libs/twitter-bootstrap/4.3.1/js/bootstrap.min.js"></script>
-    <!-- <script type="text/javascript" src="js/main.js"></script> -->
   </body>
 </html>

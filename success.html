@@ -4,6 +4,9 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>成功</title>
+    <link href="https://cdn.bootcdn.net/ajax/libs/twitter-bootstrap/4.3.1/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/index.css" />
+    <script src="js/site-footer.js" defer></script>
     <style>
       * {
         margin: 0;
@@ -15,6 +18,55 @@
     </style>
   </head>
   <body>
+    <div id="wallpaper"></div>
+    <div class="top">
+      <div class="container">
+        <nav class="navbar navbar-expand-lg navbar-light">
+          <a class="navbar-brand" href="/"
+            ><div class="logo">Katofrp</div></a
+          >
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-toggle="collapse"
+            data-target="#navbarNavDropdown"
+            aria-controls="navbarNavDropdown"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarNavDropdown">
+            <ul class="navbar-nav ml-auto">
+              <li class="navber-item active" data-path="/frp/">
+                <a href="/">首页</a>
+              </li>
+              <li class="navber-item" data-path="/frp/articles/">
+                <a target="_blank" href="articles.html">文章教程</a>
+              </li>
+              <li class="navber-item" data-path="/frp/manual/">
+                <a target="_blank" href="question.html">常见问题解答</a>
+              </li>
+              <li class="navber-item" data-path="/frp/articles/">
+                <a target="_blank" href="video.html">视频教程</a>
+              </li>
+              <li class="navber-item" data-path="/frp/manual/">
+                <a target="_blank" rel="noopener" href="https://game.yunyuan.cloud/auth/register?ref=REF6DBD76CD" title="在云鸢联机平台开设 Minecraft 云服务器，并通过网页面板管理。">MC面板云服</a>
+              </li>
+              <li class="navber-item" data-path="/frp/history/">
+                <a target="_blank" href="https://qm.qq.com/q/AGIm3K3ziK">官群</a>
+              </li>
+              <li class="navber-item" data-path="/frp/history/">
+                <a target="_blank" href="https://pd.qq.com/s/gs2gdbhia">QQ频道</a>
+              </li>
+              <!-- <li class="navber-item">
+                <a href="https://www.coze.cn/store/agent/7540617672967422004?bot_id=true&bid=6ha49se8g700r" target="_blank">AI联机问题解决（测试）</a>
+              </li> -->
+            </ul>
+          </div>
+        </nav>
+      </div>
+    </div>
     <div id="app">
       <div style="width: 70%; margin: 0 auto; text-align: center">
         <div
@@ -42,6 +94,29 @@
         </div>
       </div>
     </div>
+    <footer>
+      <div class="copyright" style="text-align: center;">
+      <!--  <img src="https://counter.katomegumi.net/get/@katofrp" style="text-align: center;margin-top: 15px;" alt="katolan" id="footer-logo"/> -->
+        <p>
+          <!-- 记住我们的官方网站：<a href="https://www.frp.moe" target="_blank">frp.moe</a> <br/> -->
+            任何使用问题可以加入<a href="https://qm.qq.com/q/jhzFDyBPz4" target="_blank">官方QQ群</a>：599075373 <br />
+         Copyright&nbsp;©&nbsp;2024&nbsp;<a
+            href="https://www.skykite.net/"
+            target="_blank"
+            >Skykite Team.</a
+          >,&nbsp;All&nbsp;rights&nbsp;reserved.<br />
+            <a href="https://afdian.com/a/seeyouagain" target="_blank">赞助支持我们</a> |
+            <a href="changelog.html" target="_blank">版本更新日志</a> |
+          <a href="https://s.threatbook.com/report/file/07afe4373e3fda3ee1dd103e693a9e48eb18f257d96c738b3371d3a39ebb2d2f" target="_blank">微步软件安全报告</a> |
+            <a href="./terms.html" target="_blank">隐私协议与使用协议</a>
+          | <a href="https://pd.qq.com/s/gs2gdbhia" target="_blank"> 联机QQ频道</a> | 合作QQ：2968608803
+            <!-- <a href="https://www.frp.moe/privacy.html" target="_blank">隐私政策</a> -->
+        </p>
+        <p data-site-registration hidden></p>
+      </div>
+    </footer>
+    <script src="https://cdn.bootcdn.net/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
+    <script src="https://cdn.bootcdn.net/ajax/libs/twitter-bootstrap/4.3.1/js/bootstrap.min.js"></script>
     <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
     <script>
       const { createApp, ref } = Vue

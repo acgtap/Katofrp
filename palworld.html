@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>幻兽帕鲁联机与专用服务器教程 | Katofrp 帮助文档</title>
+    <meta name="description" content="想快速和好友联机玩《幻兽帕鲁》？按步骤用 Steam 启动 Palworld 专用服务器，在 Katofrp 设置 UDP 8211，再复制地址邀请好友加入。附服务器密码与连接超时的处理方法。" />
+    <meta name="keywords" content="幻兽帕鲁联机, Palworld 开服, 幻兽帕鲁专用服务器, Palworld Dedicated Server, Steam 专用服务器, UDP 8211 端口, Katofrp 幻兽帕鲁, 幻兽帕鲁 IP 联机, PalWorldSettings.ini, 幻兽帕鲁服务器密码, 幻兽帕鲁连接超时" />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <link rel="canonical" href="https://katofrp.yunyuan.cloud/palworld.html" />
+
+    <meta property="og:locale" content="zh_CN" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Katofrp 帮助文档" />
+    <meta property="og:title" content="幻兽帕鲁联机与专用服务器教程 | Katofrp 帮助文档" />
+    <meta property="og:description" content="想快速和好友联机玩《幻兽帕鲁》？按步骤用 Steam 启动 Palworld 专用服务器，在 Katofrp 设置 UDP 8211，再复制地址邀请好友加入。附服务器密码与连接超时的处理方法。" />
+    <meta property="og:url" content="https://katofrp.yunyuan.cloud/palworld.html" />
+    <meta property="og:image" content="https://katofrp.yunyuan.cloud/media/docs-share.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Katofrp 帮助文档和粉色 Logo" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="幻兽帕鲁联机与专用服务器教程 | Katofrp 帮助文档" />
+    <meta name="twitter:description" content="想快速和好友联机玩《幻兽帕鲁》？按步骤用 Steam 启动 Palworld 专用服务器，在 Katofrp 设置 UDP 8211，再复制地址邀请好友加入。附服务器密码与连接超时的处理方法。" />
+    <meta name="twitter:image" content="https://katofrp.yunyuan.cloud/media/docs-share.jpg" />
+    <meta name="twitter:image:alt" content="Katofrp 帮助文档和粉色 Logo" />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "@id": "https://katofrp.yunyuan.cloud/palworld.html",
+        "url": "https://katofrp.yunyuan.cloud/palworld.html",
+        "name": "幻兽帕鲁联机与专用服务器教程 | Katofrp 帮助文档",
+        "description": "想快速和好友联机玩《幻兽帕鲁》？按步骤用 Steam 启动 Palworld 专用服务器，在 Katofrp 设置 UDP 8211，再复制地址邀请好友加入。附服务器密码与连接超时的处理方法。",
+        "inLanguage": "zh-CN",
+        "breadcrumb": {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "首页",
+              "item": "https://katofrp.yunyuan.cloud/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "帮助文档",
+              "item": "https://katofrp.yunyuan.cloud/question.html"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "幻兽帕鲁联机教程",
+              "item": "https://katofrp.yunyuan.cloud/palworld.html"
+            }
+          ]
+        },
+        "mainEntity": {
+          "@type": "TechArticle",
+          "headline": "幻兽帕鲁联机与专用服务器教程",
+          "image": "https://katofrp.yunyuan.cloud/media/docs-share.jpg",
+          "inLanguage": "zh-CN",
+          "mainEntityOfPage": {
+            "@id": "https://katofrp.yunyuan.cloud/palworld.html"
+          }
+        }
+      }
+    </script>
+    <link rel="icon" href="media/lo.png" />
+    <link rel="stylesheet" href="css/docs.css" />
+    <script src="js/docs.js" defer></script>
+    <script src="js/site-footer.js" defer></script>
+  </head>
+  <body>
+    <a class="docs-skip" href="#main-content">跳到正文</a>
+    <header class="docs-header">
+      <div class="docs-header-row">
+        <a class="docs-brand" href="question.html">
+          <img src="media/site-logo.webp" alt="" width="30" height="30" />
+          Katofrp 帮助文档
+        </a>
+        <a class="docs-download" href="index.html#download">下载客户端</a>
+      </div>
+      <div class="docs-toolbar">
+        <button type="button" aria-controls="docs-sidebar" aria-expanded="false" hidden>
+          <span class="docs-menu-icon" aria-hidden="true"></span>菜单
+        </button>
+        <button type="button" aria-controls="docs-outline" aria-expanded="false" hidden>
+          <span class="docs-outline-icon" aria-hidden="true"></span>本页目录
+        </button>
+      </div>
+    </header>
+
+    <div class="docs-layout">
+      <nav class="docs-sidebar" id="docs-sidebar" aria-label="文档导航"></nav>
+      <main class="docs-main" id="main-content" tabindex="-1">
+        <article class="docs-prose">
+          <h1>幻兽帕鲁联机教程</h1>
+          <p>本篇用于专用服务器。房主运行 Palworld Dedicated Server，好友从支持按地址连接的游戏客户端加入。通过游戏内邀请码联机时，使用游戏自带的邀请流程即可。</p>
+          <dl class="docs-facts">
+            <div><dt>连接类型</dt><dd>UDP</dd></div>
+            <div><dt>默认本地端口</dt><dd><code>8211</code></dd></div>
+          </dl>
+
+          <h2 id="host">房主启动专用服务器</h2>
+          <ol>
+            <li>在 Steam 库显示「工具」，安装 <strong>Palworld Dedicated Server</strong>。</li>
+            <li>启动时选择 <strong>Dedicated Server</strong> 并保留控制台窗口。游戏与服务端要保持版本一致。</li>
+            <li>默认监听 <code>8211</code>。如果启动参数已设置 <code>-port=</code>，记下参数里的端口。私下联机可在 <code>PalWorldSettings.ini</code> 配置服务器密码。</li>
+          </ol>
+
+          <h2 id="katofrp">配置 Katofrp</h2>
+          <p>在运行服务端的电脑上打开 Katofrp，把「通道一连接类型」设为 <strong>UDP</strong>。选支持 UDP 的节点，填 <code>8211</code> 或实际监听端口，点「启动连接」。成功后从「连接信息」复制「原始地址」。</p>
+
+          <h2 id="join">好友加入专用服务器</h2>
+          <p>在游戏主菜单选择「加入多人游戏（专用服务器）」，将原始地址（例如 <code>203.0.113.20:40210</code>）粘贴到下方的地址框，点击「连接」。如果开了服务器密码，按游戏提示输入。</p>
+          <p>连接超时时，房主先确认专用服务器窗口仍在运行，好友再核对节点地址和远程端口。Steam 更新后，记得同时更新服务端。</p>
+
+          <h2 id="references">参考资料</h2>
+          <p><a href="https://doc.natfrp.com/game/palworld.html" target="_blank" rel="noopener">幻兽帕鲁专用服务器与穿透指南</a></p>
+        </article>
+      </main>
+      <nav class="docs-outline" id="docs-outline" aria-label="本页目录" hidden></nav>
+    </div>
+
+    <footer class="docs-footer">
+      <p>Copyright © 2024 <a href="https://www.skykite.net/" target="_blank" rel="noopener">Skykite Team.</a></p>
+      <p>
+        <a href="https://qm.qq.com/q/jhzFDyBPz4" target="_blank" rel="noopener">官方 QQ 群</a> 599075373 ·
+        <a href="https://pd.qq.com/s/gs2gdbhia" target="_blank" rel="noopener">联机 QQ 频道</a> ·
+        <a href="https://afdian.com/a/seeyouagain" target="_blank" rel="noopener">赞助支持我们</a> ·
+        <a href="changelog.html">版本更新日志</a> ·
+        <a href="https://s.threatbook.com/report/file/07afe4373e3fda3ee1dd103e693a9e48eb18f257d96c738b3371d3a39ebb2d2f" target="_blank" rel="noopener">软件安全报告</a> ·
+        <a href="terms.html">隐私协议与使用协议</a> · 合作 QQ 2968608803
+      </p>
+      <p data-site-registration hidden></p>
+    </footer>
+  </body>
+</html>
